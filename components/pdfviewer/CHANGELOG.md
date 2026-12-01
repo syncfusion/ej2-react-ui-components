@@ -2,7 +2,15 @@
 
 ## [Unreleased]
 
-## 35.2.13 (2026-11-24)
+## 35.2.15 (2026-12-01)
+
+### PDF Viewer
+
+#### Bug Fixes
+
+- Fixed an issue where the collaborative users toolbar separator and empty space remained visible after all users left the session.
+
+## 35.2.14 (2026-11-26)
 
 ### PDF Viewer
 
@@ -4025,3 +4033,15 @@ The PDF Viewer component enables you to view and print the PDF files.
 - Easy navigation with the help of bookmarks, thumbnails, hyperlinks, and a table of contents.
 - Two view modes are included: fit-to-page and fit-to-width.
 - An entire document or a specific page can be printed directly from the browser.
+## 35.2.13 (2026-11-24)
+
+### PDF Viewer
+
+#### Features
+
+- Read Only Support for Annotations, Form Fields, and Comments - Introduced read only support for annotations, form fields, and comments in the PDF Viewer, enabling developers to selectively restrict editing operations based on application requirements. The feature provides granular control over annotation, form field, and comment editing while preserving document viewing, navigation, search, zooming, printing, and downloading capabilities.
+
+#### Bug Fixes
+
+- `#I891394` - Fixed an issue where the `LinkTool` and `FreehandHighlightTool` were not hidden when configured through the `annotationToolbarItems` API.
+

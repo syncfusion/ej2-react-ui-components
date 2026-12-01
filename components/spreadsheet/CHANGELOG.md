@@ -2,16 +2,18 @@
 
 ## [Unreleased]
 
-## 35.2.14 (2026-11-26)
+## 35.2.15 (2026-12-01)
 
 ### Spreadsheet
 
 #### Bug fixes
 
-- `#I890449` - Issue with "duplicate replies appearing in threaded comments during spreadsheet export" has been resolved.
-- `#I889330` - Issue with "number format being improperly inherited by formula cells when importing an Excel workbook" has been resolved.
-- `#I890196` - Issue with "focus not returning to the spreadsheet after interacting with ribbon buttons" has been resolved.
-- `#I890749` - Issue with "spreadsheet conditional formatting range is not shifted correctly when inserting columns using `insertColumn` API" has been resolved.
+- `#I891429` - Issue with "filter functionality not working properly after inserting or deleting rows at or above the filter header row in the spreadsheet" has been resolved.
+- `#I891435` - Issue with "formula references not being restored properly and resulting in `#REF!` errors when undoing row or column deletion in the spreadsheet" has been resolved.
+- `#I891856` - Issue with "suspend/resume refresh where a rich-text cell was not refreshed properly after insert row or column operations" has been resolved.
+- `#I890850` - Issue with "`beforeCellUpdate` event cancellation not preventing Clear actions in the Spreadsheet" has been resolved.
+- `#I891360` - Issue with "relative formula references being calculated incorrectly during autoFill in filtered ranges with hidden rows" has been resolved.
+- `#I891433` - Issue with "filter conditions and hidden rows not being restored properly after undoing a filtered column deletion in the spreadsheet" has been resolved.
 
 ## 35.1.46 (2026-11-11)
 
@@ -1456,7 +1458,18 @@ The Spreadsheet is an user interactive component to organize and analyze data in
 - **Save:** Provides option to save spreadsheet data as excel file.
 - **RTL:** Provides right-to-left mode which aligns content in the spreadsheet component from right to left.
 - **Localization:** Provides inherent support to localize the UI.
-- **Accessibility:** Provides with built-in accessibility support which helps to access all the spreadsheet component features using the keyboard, screen readers, or other assistive technology devices.## 35.1.42 (2026-10-27)
+- **Accessibility:** Provides with built-in accessibility support which helps to access all the spreadsheet component features using the keyboard, screen readers, or other assistive technology devices.## 35.2.14 (2026-11-26)
+
+### Spreadsheet
+
+#### Bug fixes
+
+- `#I890449` - Issue with "duplicate replies appearing in threaded comments during spreadsheet export" has been resolved.
+- `#I889330` - Issue with "number format being improperly inherited by formula cells when importing an Excel workbook" has been resolved.
+- `#I890196` - Issue with "focus not returning to the spreadsheet after interacting with ribbon buttons" has been resolved.
+- `#I890749` - Issue with "spreadsheet conditional formatting range is not shifted correctly when inserting columns using `insertColumn` API" has been resolved.
+
+## 35.1.42 (2026-10-27)
 
 ### Spreadsheet
 

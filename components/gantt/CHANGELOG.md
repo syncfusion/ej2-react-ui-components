@@ -2,7 +2,31 @@
 
 ## [Unreleased]
 
-## 35.2.13 (2026-11-24)
+## 35.2.15 (2026-12-01)
+
+### GanttChart
+
+#### Features
+
+**Introduced S-Curve for Project Performance Visualization**
+
+S-Curve provides a visual representation of cumulative project progress and duration over time within the Gantt Chart. It enables project performance analysis by comparing earned progress against planned duration throughout the project schedule.
+
+To use this feature, inject the `SCurve` module using `Gantt.Inject(SCurve)` and enable it through the `sCurveSettings.visible` property. Configure one or more datasets through the `sCurveSettings.dataSet` collection to display **Progress** and **Duration** S-Curves. You can also customize S-Curve tooltips using the `tooltipSettings.sCurve` property and include S-Curves in PDF export output for project reporting.
+
+**Introduced Progress Line Support**
+
+Progress Line enables users to visualize project progress against a specified status date by displaying a graphical progress indicator across the Gantt timeline. This helps identify whether tasks are progressing as planned and provides better visibility into project schedule performance.
+
+To use this feature, inject the `ProgressLine` module using `Gantt.Inject(ProgressLine)` and enable it through the `progressLine` property. You can configure the status date and customize the appearance of the progress line through the `statusDate`, `lineColor`, and `lineWidth` properties.
+
+**Introduced Segment Tooltip Support**
+
+Segment Tooltip provides detailed information for individual task segments when hovering over a segment. This improves task visibility and helps users quickly understand segment-specific details without additional interaction.
+
+To use this feature, enable the `showSegmentTooltip` through the `tooltipSettings` property.
+
+## 35.2.14 (2026-11-26)
 
 ### GanttChart
 
@@ -2859,7 +2883,19 @@ By disabling this `API` we can improve load time performance by two time. Please
 - **Filtering** – Offers filtering the Gantt content using column menu filtering along with toolbar search box.
 - **Customizable columns** – Customize the columns and add custom columns to Gantt chart at initialization through column property.
 - **Enriched UI** – Support for Material, bootstrap, fabric and high contrast themes along with other UI options like holidays support, vertical and horizontal grid lines support and so on.
-- **Localization** - Provides inherent support to localize the UI.## GanttChart
+- **Localization** - Provides inherent support to localize the UI.## 35.2.13 (2026-11-24)
+
+### GanttChart
+
+#### Feature
+
+**Introduced Dom Virtualization for Improved Scrolling Performance**
+
+Dom Virtualization improves Gantt Chart scrolling performance when working with large task collections by rendering only the rows visible within the viewport and dynamically updating the Dom during scrolling. This reduces the number of rendered elements, resulting in smoother scrolling, lower memory consumption, and improved responsiveness when navigating large datasets.
+
+To use this feature, inject the `DomVirtualization` module using `Gantt.Inject(DomVirtualization)` and enable it through the `enableDomVirtualization` property. You can also configure the number of buffered rows rendered outside the viewport through `domVirtualizationSettings.rowBuffer` (default: `20`).
+
+## GanttChart
 
 ### Bug Fix
 

@@ -2,7 +2,28 @@
 
 ## [Unreleased]
 
-## 35.2.13 (2026-11-24)
+## 35.2.15 (2026-12-01)
+
+### Grid
+
+#### Bug Fixes
+
+- `#I893629` - Fixed an issue where a script error was thrown when cancelling a sorting action by setting `args.cancel = true` in the `actionBegin` event.
+- `#FB76684` - Resolved a script error that occurred during Grid destruction when the `.e-gridpopup` element was not available.
+- `#I889824` - Fixed an issue where Excel Filter failed to apply filtering for date-time values entered in the same format as the displayed cell value.
+- `#I892707` - Fixed an issue where group caption aggregate cells for non-frozen columns remained fixed during horizontal scrolling when using frozen columns and grouping.
+- `#I889774` - Fixed an issue where Excel Filter threw a script error for column field names that begin with a numeric character.
+- `#I892366` - Fixed an issue where unselected rows were incorrectly restored after sorting when persist selection was enabled.
+
+#### Features
+
+- Added support for locking the selection state of specific rows to prevent deselection through checkbox interactions.
+- Added support for programmatically deselecting specific rows in the Grid selection module.
+- Added a configurable Tool Panel that provides a centralized interface for managing Grid functionalities.
+- Added built-in Named and Relative Date Range options for enhanced date filtering and selection experiences.
+- Added undo and redo capabilities for Grid operations, allowing users to quickly reverse or restore actions.
+
+## 35.2.14 (2026-11-26)
 
 ### Grid
 
@@ -2851,7 +2872,26 @@ Grid component is used to display and manipulate tabular data with configuration
 - **Hierarchy Grid** - It is used to display table data in hierarchical structure which can show or hide by clicking on expand or collapse button.
 - **Print and Exporting** - Provides the option to print and exporting grid records.
 - **RTL** - Provides a full-fledged right-to-left mode which aligns content in the Grid component from right to left.
-- **Localization** - Provides inherent support to localize the UI.## Grid
+- **Localization** - Provides inherent support to localize the UI.## 35.2.13 (2026-11-24)
+
+### Grid
+
+#### Bug Fixes
+
+- `#I888633` - Fixed an issue where the Update and Cancel toolbar buttons became disabled during batch editing.
+- `#I888553` - Fixed an issue where command columns remained in edit state after the data source was updated during inline editing with infinite scrolling enabled.
+- `#I886868` - Fixed an issue where pressing the `Enter` key submitted the form when using an `editTemplate`.
+
+#### Features
+
+- Added support for highlighting matching search values within Grid cells and navigating between search results.
+- Added cell and row flash highlighting for data updates, with configurable animations.
+- Added a configurable Status Bar with built-in summary panels, custom templates and real-time updates for row counts, selections and aggregates.
+- Added the `allowTextSelection` property as an additional option to enable native text selection and copying within Grid cells.
+- Added Default and Immediate search modes, where Immediate mode shows search results while typing without pressing the `Enter` key.
+- Added keyboard support for resizing columns directly from a focused header cell.
+
+## Grid
 
 ### Bug Fixes
 

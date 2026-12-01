@@ -2,6 +2,39 @@
 
 ## [Unreleased]
 
+## 35.2.15 (2026-12-01)
+
+### DocumentEditor
+
+#### Bug Fixes
+
+-`#I894122` - Resolved an issue where header content overlapped in Document Editor.
+-`#I893138` - Fixed an issue where entered text was not visible while editing content in the header.
+-`#I893072` - Resolved an issue where Document Editor inserted an additional page break and positioned the cursor incorrectly after deleting a page created using a page break.
+-`#I892641` - Fixed an issue where the table of contents structure changed after importing a document.
+-`#I892602` - Resolved an issue where text in the header could not be selected for copying.
+-`#I892595` - Fixed an issue where a table moved to the previous page and overlapped existing content when increasing row height by dragging the row boundary.
+-`#I892292` - Resolved an issue where text selection behaved incorrectly within header content.
+-`#I892239` - Fixed an issue where table row height was reduced when activating the row resize handle, resulting in an incorrect table layout.
+-`#I891513` - Resolved an issue where the Undo operation did not restore table pagination after a row was split across pages.
+-`#I891878` - Fixed an error that occurred when deleting a bookmark containing a table that spanned multiple pages.
+-`#I881912` - Implemented bundle size optimizations for injectable modules.
+-`#I876252` - Fixed an cut off right-side content issue during document rendering.
+-`#I888907` - Resolved an issue where Document Editor preserved paragraph layout differently from Microsoft Word for specific text line rendering scenarios.
+
+-`#I894122` - Resolved an issue where header content overlapped in Document Editor.
+-`#I893138` - Fixed an issue where entered text was not visible while editing content in the header.
+-`#I893072` - Resolved an issue where Document Editor inserted an additional page break and positioned the cursor incorrectly after deleting a page created using a page break.
+-`#I892641` - Fixed an issue where the table of contents structure changed after importing a document.
+-`#I892602` - Resolved an issue where text in the header could not be selected for copying.
+-`#I892595` - Fixed an issue where a table moved to the previous page and overlapped existing content when increasing row height by dragging the row boundary.
+-`#I892292` - Resolved an issue where text selection behaved incorrectly within header content.
+-`#I892239` - Fixed an issue where table row height was reduced when activating the row resize handle, resulting in an incorrect table layout.
+-`#I891513` - Resolved an issue where the Undo operation did not restore table pagination after a row was split across pages.
+-`#I891878` - Fixed an error that occurred when deleting a bookmark containing a table that spanned multiple pages.
+-`#I876252` - Fixed an cut off right-side content issue during document rendering.
+-`#I888907` - Resolved an issue where Document Editor preserved paragraph layout differently from Microsoft Word for specific text line rendering scenarios.
+
 ## 35.2.14 (2026-11-26)
 
 ### DocumentEditor
@@ -5553,7 +5586,27 @@ The Document Editor component is used to create, edit, view, and print Word docu
 - Allows user interactions like zoom, scroll, select contents through touch, mouse, and keyboard.
 - Provides intuitive UI options like context menu, dialogs, and navigation pane.
 - Creates a lightweight Word viewer using module injection to view and prints Word documents.
-- Added `Syncfusion.EJ2.DocumentEditor` NuGet package that contains helper library for converting Word documents to `Syncfusion Document Text (*.sfdt)`. It supports .NET Standard 2.0 Framework.## 30.2.4 (2025-08-07)
+- Added `Syncfusion.EJ2.DocumentEditor` NuGet package that contains helper library for converting Word documents to `Syncfusion Document Text (*.sfdt)`. It supports .NET Standard 2.0 Framework.## 35.2.13 (2026-11-24)
+
+### DocumentEditor
+
+#### Bug Fixes
+
+- `#I889929` - Resolved an issue where paragraph alignment was not preserved when importing Word documents.
+- `#I882117` - Fixed an issue where the table layout differed between Document Editor and Microsoft Word.
+- `#I885120` - Fixed an issue where a numbered list following a table incorrectly continued numbering from a multilevel list inside the table.
+- `#I888451` - Resolved an issue where DOCX export updated fractional values for Open XML integer attributes.
+- `#I888603` - Fixed an exception that occurred when deleting page content using backward selection and the Backspace key.
+- `#I886837` - Resolved an issue where Document Editor applied inconsistent formatting when text was inserted inside a formatted queued text range during collaborative editing.
+- `#I888209` - Fixed an issue where Document Editor collaborative editing dropped overlapping insertion revisions during server-side document saving.
+- `#I888207` - Resolved an issue where collaborative editing server-side replay inserted text at incorrect positions and incorrectly merged tracked revisions while replaying actions.
+- `#I888208` - Fixed an issue where server-side collaborative editing lost tracked insertion revisions on paragraph marks when the Enter key was pressed consecutively.
+- `#I890428` - Resolved an issue where imported documents contained large empty gaps.
+- `#I890940` - Fixed an exception that occurred when inserting a field after pasting SFDT content into a header.
+- `#I888473` - Resolved an issue where valid words were incorrectly marked as spelling errors when affix rules replaced the complete root word.
+- `#I883720` - Fixed an issue where the table resized improperly when dragging the right border of the last table column in Document Editor.
+
+## 30.2.4 (2025-08-07)
 
 ### DocumentEditor
 
