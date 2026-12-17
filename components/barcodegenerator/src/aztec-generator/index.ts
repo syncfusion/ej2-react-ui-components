@@ -1,0 +1,1 @@
+export * from './aztecgenerator.component';

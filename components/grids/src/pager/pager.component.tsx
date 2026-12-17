@@ -8,7 +8,7 @@ export interface PagerTypecast {
 }
 /**
  * `PagerComponent` represents the react Pager.
- * ```tsx
+ * ```
  * <PagerComponent/>
  * ```
  */

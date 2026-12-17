@@ -2,31 +2,7 @@
 
 ## [Unreleased]
 
-## 35.2.17 (2026-12-08)
-
-### Tree Grid
-
-#### Bug Fixes
-
-- `#FB76684` - Resolved a script error that occurred during TreeGrid destruction.
-
-## 35.2.15 (2026-12-01)
-
-### Tree Grid
-
-#### Features
-
-- Added support for multiple row drag and drop targets in TreeGrid, enabling hierarchical records to be dragged and dropped between configured TreeGrid instances.
-
-## 35.1.46 (2026-11-11)
-
-### Tree Grid
-
-#### Bug Fixes
-
-- `#I886859` - Resolved an issue in the load-on-demand remote data TreeGrid where expanding one parent record incorrectly changed the expand icon state of other parent records.
-
-## 35.1.37 (2026-09-29)
+## 36.1.28 (2026-12-17)
 
 ### Tree Grid
 

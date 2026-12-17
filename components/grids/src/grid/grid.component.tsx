@@ -15,7 +15,7 @@ export interface GridTypecast {
 }
 /**
  * `GridComponent` represents the react Grid.
- * ```tsx
+ * ```
  * <GridComponent dataSource={data} allowPaging={true} allowSorting={true}/>
  * ```
  */

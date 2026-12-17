@@ -2,109 +2,209 @@
 
 ## [Unreleased]
 
-## 35.2.17 (2026-12-08)
+## 36.1.28 (2026-12-17)
 
 ### Grid
 
 #### Bug Fixes
 
-- `#I889824` - Resolved an issue where the `Excel Filter` did not correctly filter `DateTime` column values when the entered filter value matched the displayed cell format.
-- `#FB76684` - Resolved a script error that occurred during Grid destruction.
-
-## 35.2.15 (2026-12-01)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I893629` - Fixed an issue where a script error was thrown when cancelling a sorting action by setting `args.cancel = true` in the `actionBegin` event.
-- `#FB76684` - Resolved a script error that occurred during Grid destruction when the `.e-gridpopup` element was not available.
-- `#I889824` - Fixed an issue where Excel Filter failed to apply filtering for date-time values entered in the same format as the displayed cell value.
-- `#I892707` - Fixed an issue where group caption aggregate cells for non-frozen columns remained fixed during horizontal scrolling when using frozen columns and grouping.
-- `#I889774` - Fixed an issue where Excel Filter threw a script error for column field names that begin with a numeric character.
-- `#I892366` - Fixed an issue where unselected rows were incorrectly restored after sorting when persist selection was enabled.
+- `#I875401` - Resolved scrolling flickering and eliminated redundant `setCellValue` invocations for template columns, improving overall rendering performance.
 
 #### Features
 
-- Added support for locking the selection state of specific rows to prevent deselection through checkbox interactions.
-- Added support for programmatically deselecting specific rows in the Grid selection module.
-- Added a configurable Tool Panel that provides a centralized interface for managing Grid functionalities.
-- Added built-in Named and Relative Date Range options for enhanced date filtering and selection experiences.
-- Added undo and redo capabilities for Grid operations, allowing users to quickly reverse or restore actions.
-
-## 35.2.14 (2026-11-26)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I888633` - Fixed an issue where the Update and Cancel toolbar buttons became disabled during batch editing.
-- `#I888553` - Fixed an issue where command columns remained in edit state after the data source was updated during inline editing with infinite scrolling enabled.
-- `#I886868` - Fixed an issue where pressing the `Enter` key submitted the form when using an `editTemplate`.
-
-#### Features
-
-- Added support for highlighting matching search values within Grid cells and navigating between search results.
-- Added cell and row flash highlighting for data updates, with configurable animations.
-- Added a configurable Status Bar with built-in summary panels, custom templates and real-time updates for row counts, selections and aggregates.
-- Added the `allowTextSelection` property as an additional option to enable native text selection and copying within Grid cells.
-- Added Default and Immediate search modes, where Immediate mode shows search results while typing without pressing the `Enter` key.
-- Added keyboard support for resizing columns directly from a focused header cell.
-
-## 35.2.12 (2026-11-18)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I884591` - Resolved an issue where function-based `emptyRecordTemplate` was not rendered in React child Grids. Improved React context detection to ensure proper empty record template rendering in child Grid scenarios.
-- `#FB76239` - Resolved an issue where Grid `popup` components were rendered behind Angular CDK Dialog containers. Improved dialog container detection to ensure proper `popup` rendering within Angular dialog environments.
-- `#FB76523` - Fixed an issue with the `aria-sort` attribute not retaining the correct value after a header refresh.
-
-#### Features
-
-- `#I854400` - Added `enableCache` support for custom data binding to reuse previously fetched data, reducing unnecessary data requests and improving performance.
-- `#I698641`, `#I715172` - Added `enableCountLessMode` support for infinite scrolling. The Grid can now load data without a total record count and automatically stops fetching data when the returned record count is less than the configured page size.
-
-## 35.1.42 (2026-10-27)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I882490` - Resolved an issue where tab navigation became unresponsive after pressing the escape key during inline editing in a command column.
-- `#I881718`- Fixed an issue where column resizing enforced a minimum width of `10px` even when the `minWidth` property was explicitly set to 0.
-
-## 35.1.41 (2026-10-20)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I879141` - Fixed an issue where the focus indicator was not retained on the column header after sorting a column using keyboard interaction.
-- `#I877941` - Resolved an accessibility issue that caused the clipboard element to be announced by screen readers when performing a paste action.
-
-## 35.1.40 (2026-10-13)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I878707` - Fixed an issue where clicking the Filter Bar clear icon did not instantly remove the applied filter when the `OnEnter` filter mode was enabled.
-- `#I877718` - Fixed a script error that occurred when navigating between cells after adding multiple rows in Batch editing mode.
-
-## 35.1.39 (2026-10-07)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I873552` - Fixed an issue where grouping a column whose field name started with a numeric character resulted in a `querySelector` syntax error.
-- `#I873174` - Resolved an issue where entering text in the Grid filter bar using the Chinese `Pinyin` IME resulted in duplicated characters when `Immediate Filtering` mode was enabled.
-- `#FB75803` - Resolved an issue where the Group Reorder drag handle tooltip was not localized and always displayed "Drag" regardless of the configured culture.
-- `#I874924` - Fixed an issue where calling the `getContent` method after the Grid had been destroyed resulted in a script error.
+- Added support for expanding grouped records to a specified hierarchy level and introduced sticky group captions that remain visible during scrolling.
+- Added column `DOM virtualization` to improve rendering performance and memory efficiency when handling a large number of columns.
+- `#FB2430` - Enhanced filtering functionality with support for array type columns, enabling efficient filtering across complex data structures.
+- Added inline query filtering, allowing users to apply custom filter expressions through a single input field for a faster and more flexible filtering experience.
+- `#FB67407` - Improved horizontal scrolling through touch gestures in the header area, enhancing usability on touch-enabled devices.
 
 ## 35.1.37 (2026-09-29)
+
+### Grid
+
+#### Bug Fixes
+
+- Fixed `aria-sort` attribute value case sensitivity issue after grid header refresh.
+
+- `#I844794` - Resolved an issue where the "Select All" action failed to work when using remote data without paging or virtual scrolling.
+
+#### Features
+
+- Introduced `Advanced Filtering` support, enabling users to perform complex filtering operations through an integrated Query Builder displayed in a dialog. This provides an intuitive way to create and manage multiple filter conditions with ease.
+- Added `Formula Cell` support, allowing users to define formulas and perform calculations directly within Grid cells, similar to spreadsheet applications. This enhancement simplifies data computation and improves productivity.
+- Introduced a `Row Number` column feature that automatically displays sequential numbers for data rows, making it easier to identify, reference, and navigate records.
+- Added support for customizing `Header Row Height`, enabling greater control over header presentation and allowing header rows to better accommodate varying content and layout requirements.
+- Introduced `Empty Sticky Row` support, ensuring the empty row remains visible during horizontal scrolling. This enhancement provides a more consistent and seamless user experience when working with wide datasets.
+
+- Introduced `DOM virtualization` support to improve rendering performance by minimizing the number of DOM elements created during scrolling, making the Grid more efficient when handling large datasets.
+- Added support for cell level editing, allowing users to edit individual cells directly without switching an entire row into edit mode, thereby improving editing flexibility and overall user experience.
+- Implemented undo and redo functionality for batch editing in the Grid, enabling users to easily revert or reapply changes and enhancing overall data manipulation usability.
+- Enabled immediate filtering support in `Excel` and `Checkbox` filter types, allowing filter operations to be applied instantly without requiring users to explicitly confirm their selection.
+- Enhanced the `Column Chooser` with immediate show and hide action support, so column visibility changes are reflected instantly when toggled, improving usability and interaction speed.
+- Added support for setting the Grid height using viewport height units, enabling better responsiveness and adaptability across different screen sizes.
+- Introduced support for displaying footer aggregate values while using column `virtualization`, ensuring accurate summary information even in highly optimized rendering scenarios.
+- Added a new `cellFocus` event that is triggered whenever a grid cell receives focus, providing better control for developers to handle focus-related interactions and improve accessibility.
+- Introduced `detailExpanded` and `detailCollapsed` events to notify when detail rows are expanded or collapsed, allowing developers to track and respond to detail row state changes effectively.
+
+## 34.1.29 (2026-07-06)
+
+### Grid
+
+#### Bug Fixes
+
+- `#I844794` - Resolved an issue where the "Select All" action failed to work when using remote data without paging or virtual scrolling.
+
+#### Features
+
+- Introduced `DOM virtualization` support to improve rendering performance by minimizing the number of DOM elements created during scrolling, making the Grid more efficient when handling large datasets.
+- Added support for cell level editing, allowing users to edit individual cells directly without switching an entire row into edit mode, thereby improving editing flexibility and overall user experience.
+- Implemented undo and redo functionality for batch editing in the Grid, enabling users to easily revert or reapply changes and enhancing overall data manipulation usability.
+- Enabled immediate filtering support in `Excel` and `Checkbox` filter types, allowing filter operations to be applied instantly without requiring users to explicitly confirm their selection.
+- Enhanced the `Column Chooser` with immediate show and hide action support, so column visibility changes are reflected instantly when toggled, improving usability and interaction speed.
+- Added support for setting the Grid height using viewport height units, enabling better responsiveness and adaptability across different screen sizes.
+- Introduced support for displaying footer aggregate values while using column `virtualization`, ensuring accurate summary information even in highly optimized rendering scenarios.
+- Added a new `cellFocus` event that is triggered whenever a grid cell receives focus, providing better control for developers to handle focus-related interactions and improve accessibility.
+- Introduced `detailExpanded` and `detailCollapsed` events to notify when detail rows are expanded or collapsed, allowing developers to track and respond to detail row state changes effectively.
+
+## 33.1.44 (2026-03-16)
+
+### Grid
+
+#### Features
+
+- `#FB71021` - The Grid now fully supports checkbox row selection when lazy-loaded grouping is enabled. Rows can be selected seamlessly across large grouped datasets, even beyond the visible viewport. This significantly improves usability and workflow efficiency when working with extensive grouped data.
+- The virtual scrolling has been significantly enhanced for smoothness. This ensures fluid vertical and horizontal transitions, providing a much smoother and more responsive experience during fast scrolling when `virtualization` is enabled.
+
+#### Breaking changes
+
+- Hover effects on selected rows are now consistent across all themes. The hover and selected colours are aligned, making hovered selected rows easier to recognize and improving visual feedback, usability, and consistency.
+
+## 32.1.19 (2025-12-16)
+
+### Grid
+
+#### Features
+
+- `#FB63036` - The Data Grid now supports row pinning through the `isRowPinned` callback function. This enables important rows to remain fixed at the top and stay visible during all data operations.
+- `#FB6422` - Added support for performing data operations (sorting, filtering, searching) based on foreign key values when using the URL Adaptor in Data Grid.
+- `#I780354` - Introduced `detailExpand` and `detailCollapse` events, which are triggered before a detail row is expanded or collapsed. These events provide greater control over detail row rendering.
+
+#### Breaking Changes
+
+- `#FB69807` - Fixed alignment issues with filter, sort, and menu icons in the grid header caused by the text wrap feature by adding an additional container and styles to the header element. This update improves icon alignment but may introduce minor differences in header text and icon positioning compared to previous versions.
+
+## 31.1.17 (2025-09-05)
+
+### Grid
+
+#### Features
+
+- The Grid now supports merging cells with matching data using `enableRowSpan` and `enableColumnSpan`. This feature enhances data visualization by automatically combining cells across rows or columns.
+- `#I619033` - The Grid allows reordering the column chooser list with the `beforeColumnChooserOpen` event. You can sort or set a custom column sequence for a better experience.
+
+#### Breaking Changes
+
+- `#I728489` - Improved accessibility in Grid by updating attribute naming conventions. The following attributes have been changed to align with standard HTML `data-` attributes:
+
+| Before                   | After                   |
+|--------------------------|-------------------------|
+| `ej-mappingname`         | `data-mappingname`      |
+| `ej-mappingvalue`        | `data-mappingvalue`     |
+| `e-mappingguid`          | `data-mappinguid`       |
+| `uid`                    | `data-uid`              |
+| `colType`                | `data-coltype`          |
+| `Index`                  | `data-index`            |
+| `data-e-mappingguid`     | `data-mappinguid`       |
+| `data-e-mappingname`     | `data-mappingname`      |
+
+## 30.1.37 (2025-06-25)
+
+### Grid
+
+#### Bug Fixes
+
+- `#I715508` - Introduced the `columnMenuClose` and `contextMenuClose` events, which are triggered upon closing their respective menus. These events offer enhanced control over menu dismissal actions.
+- `#I709217` - Introduced the `reorderColumnByModel` method to support programmatic reordering of individual columns as well as stacked header columns.
+
+- `#I713854` - Resolved memory leak issues related to templates when performing data actions in the Grid using React 19.
+- `#I715508` - Introduced the `columnMenuClose` and `contextMenuClose` events, which are triggered upon closing their respective menus. These events offer enhanced control over menu dismissal actions.
+- `#I709217` - Introduced the `reorderColumnByModel` method to support programmatic reordering of individual columns as well as stacked header columns.
+
+#### Features
+
+- Added support to visualize selected Grid records as charts using context menu options. This functionality is powered by the new `@syncfusion/ej2-grid-chart` package, which displays a `popup` chart based on the selected data. Users can choose from various chart options and customize settings dynamically to suit their data visualization needs.
+
+#### Breaking Changes
+
+- The `beforeCustomFilterOpen` event, which was previously an internal-only API, is now publicly accessible. This allows users to customize the filter UI before it is rendered.
+
+## 29.1.33 (2025-03-25)
+
+### Grid
+
+#### Bug Fixes
+
+- `#FB65738` - The issue where the menu Filter with `greaterthanorequal to 0` displayed rows with undefined values has been resolved.
+- `#I694874` - Fixed an issue that caused a script error when expanding grouped rows and selecting all columns in the column chooser.
+- `#FB65764` - Resolved an issue where opening the checkbox filter with the `hideSearchbox` option enabled caused an error.
+
+#### Features
+
+- `#I651431` - The Grid now supports enhanced `in` and `not in` filters, allowing users to filter multiple values in a column using a `multiselect dropdown` with checkboxes. Explore the demo [here](https://ej2.syncfusion.com/demos/#/tailwind3/grid/filter-menu.html).
+- `#I657081` - The `DataManager` now supports the `enableCache` property to skip requests for revisited pages, with the cache resetting on actions like sorting or filtering. Explore the demo [here](https://ej2.syncfusion.com/demos/#/tailwind3/grid/remote-data.html).
+- The `DataManager` now supports middle ware integration, enabling modifications to requests and responses for authentication, error handling, and data transformation.
+- `#I612266` - The Grid now supports infinite scrolling for detail rows, integrating with hierarchical grids and detail templates. This enhancement enables smooth scrolling, multi-level child grids, and better handling of hierarchical data.
+- `#I419589` - The Grid now supports column chooser templates, allowing users to customize the header, content, and footer with custom elements like checkboxes or icons for a personalized UI. Explore the demo [here](https://ej2.syncfusion.com/demos/#/tailwind3/grid/stacked-header.html).
+- `#FB57941` - Enhanced the Grid filtering and searching functionality to ignore accents in the URL Adaptor when performing data actions.
+- `#FB62797` - Improved sorting performance in the Grid for large datasets, reducing delays caused by client side processing.
+- Enhanced the EJ2 Grid performance by removing unnecessary attributes and inline styles, ensuring a leaner HTML structure for faster rendering and improved responsiveness.
+- Provided support for rendering column template cells with or without the `aria-label` attribute using the new `enableAriaLabel` API in column settings. This provides flexibility in accessibility configurations based on requirements.
+
+- `#I651431` - The Grid now supports enhanced `in` and `not in` filters, allowing users to filter multiple values in a column using a `multiselect dropdown` with checkboxes. Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/tailwind3/grid/filter-menu).
+- `#I657081` - The `DataManager` now supports the `enableCache` property to skip requests for revisited pages, with the cache resetting on actions like sorting or filtering. Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/tailwind3/grid/remote-data).
+- The `DataManager` now supports middle ware integration, enabling modifications to requests and responses for authentication, error handling, and data transformation.
+- `#I612266` - The Grid now supports infinite scrolling for detail rows, integrating with hierarchical grids and detail templates. This enhancement enables smooth scrolling, multi-level child grids, and better handling of hierarchical data.
+- `#I419589` - The Grid now supports column chooser templates, allowing users to customize the header, content, and footer with custom elements like checkboxes or icons for a personalized UI. Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/tailwind3/grid/stacked-header).
+- `#FB57941` - Enhanced the Grid filtering and searching functionality to ignore accents in the URL Adaptor when performing data actions.
+- `#FB62797` - Improved sorting performance in the Grid for large datasets, reducing delays caused by client side processing.
+- Enhanced the EJ2 Grid performance by removing unnecessary attributes and inline styles, ensuring a leaner HTML structure for faster rendering and improved responsiveness.
+- Provided support for rendering column template cells with or without the `aria-label` attribute using the new `enableAriaLabel` API in column settings. This provides flexibility in accessibility configurations based on requirements.
+
+#### Breaking Changes
+
+- To enhance grid performance, we have removed the `data-rowindex` and `data-colindex` attributes from the `tr` and `td` elements. Instead, use the `aria-rowindex` and `aria-colindex` attributes.
+
+## 28.1.33 (2024-12-12)
+
+### Grid
+
+#### Features
+
+- The column resizing feature in the grid has been enhanced to ensure seamless usability on touch devices, improving user experience across platforms.
+
+#### Bug fixes
+
+- `#I657741` - Resolved the issue where the Escape key was not functioning correctly for the filter in the column menu.
+- `#I656105`, `#I641521` - Resolved the issue where the `selectedRowIndex` property and `selectRow` method did not properly navigate the selected record into the viewport.
+- `#I643507` - The issue where `Ctrl+Home` and `Ctrl+End` key navigation did not work correctly with virtual scrolling has been resolved.
+
+## 27.1.48 (2024-09-18)
+
+### Grid
+
+#### Features
+
+- `#FB52338` - Previously, the Grid Filter, Column Menu, and Column Chooser `popups` didn’t display fully when the grid height was less than the `popup` height, such as when the grid height was under `300px`. This issue has been fixed, and the `popups` now display fully without adjusting the grid height at any size.
+- The `DataGrid` Adaptive view now only renders an adaptive layout for mobile screens when the `AdaptiveUIMode` property is set to Mobile.
+- `#I586042` - `OnDemand` support for Checkbox and Excel-type filtering is now available in Adaptive UI [here](https://ej2.syncfusion.com/documentation/api/grid/#enableinfinitescrolling).
+- The Data Grid has improved the `Fluent 2` theme and added support for `Fluent2-high contrast`. Explore the demo [here](https://ej2.syncfusion.com/demos/#/fluent2-highcontrast/grid/grid-overview.html).
+
+- `#FB52338` - Previously, the Grid Filter, Column Menu, and Column Chooser `popups` didn’t display fully when the grid height was less than the `popup` height, such as when the grid height was under `300px`. This issue has been fixed, and the `popups` now display fully without adjusting the grid height at any size.
+- The `DataGrid` Adaptive view now only renders an adaptive layout for mobile screens when the `AdaptiveUIMode` property is set to Mobile.
+- `#I586042` - `OnDemand` support for Checkbox and Excel-type filtering is now available in Adaptive UI [here](https://ej2.syncfusion.com/react/documentation/api/grid/#enableinfinitescrolling).
+- The Data Grid has improved the `Fluent 2` theme and added support for `Fluent2-high contrast`. Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/fluent2-highcontrast/grid/overview).
+
+## 26.1.35 (2024-06-11)
 
 ### Grid
 
@@ -113,6 +213,10 @@
 - `#FB3775` - The `ODataV4` functionality has been enhanced, enabling you to invoke custom URLs for data fetching and CRUD actions.
 - Lazy load grouping with sorting performance has been improved, allowing you to handle large datasets without performance lag.
 - The Fluent 2 theme are now available in both light and dark modes on the EJ2 Grid. Explore the demo [here](https://ej2.syncfusion.com/demos/#/fluent2/grid/grid-overview.html).
+
+- `#FB3775` - The `ODataV4` functionality has been enhanced, enabling you to invoke custom URLs for data fetching and CRUD actions.
+- Lazy load grouping with sorting performance has been improved, allowing you to handle large datasets without performance lag.
+- The Fluent 2 theme are now available in both light and dark modes on the EJ2 Grid. Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/fluent2/grid/overview).
 
 ## 25.1.35 (2024-03-15)
 
@@ -2881,48 +2985,4 @@ Grid component is used to display and manipulate tabular data with configuration
 - **Hierarchy Grid** - It is used to display table data in hierarchical structure which can show or hide by clicking on expand or collapse button.
 - **Print and Exporting** - Provides the option to print and exporting grid records.
 - **RTL** - Provides a full-fledged right-to-left mode which aligns content in the Grid component from right to left.
-- **Localization** - Provides inherent support to localize the UI.## 35.2.13 (2026-11-24)
-
-### Grid
-
-#### Bug Fixes
-
-- `#I888633` - Fixed an issue where the Update and Cancel toolbar buttons became disabled during batch editing.
-- `#I888553` - Fixed an issue where command columns remained in edit state after the data source was updated during inline editing with infinite scrolling enabled.
-- `#I886868` - Fixed an issue where pressing the `Enter` key submitted the form when using an `editTemplate`.
-
-#### Features
-
-- Added support for highlighting matching search values within Grid cells and navigating between search results.
-- Added cell and row flash highlighting for data updates, with configurable animations.
-- Added a configurable Status Bar with built-in summary panels, custom templates and real-time updates for row counts, selections and aggregates.
-- Added the `allowTextSelection` property as an additional option to enable native text selection and copying within Grid cells.
-- Added Default and Immediate search modes, where Immediate mode shows search results while typing without pressing the `Enter` key.
-- Added keyboard support for resizing columns directly from a focused header cell.
-
-## Grid
-
-### Bug Fixes
-
-- `#I844794` - Resolved an issue where the "Select All" action failed to work when using remote data without paging or virtual scrolling.
-
-### Features
-
-- Introduced `DOM virtualization` support to improve rendering performance by minimizing the number of DOM elements created during scrolling, making the Grid more efficient when handling large datasets.
-- Added support for cell level editing, allowing users to edit individual cells directly without switching an entire row into edit mode, thereby improving editing flexibility and overall user experience.
-- Implemented undo and redo functionality for batch editing in the Grid, enabling users to easily revert or reapply changes and enhancing overall data manipulation usability.
-- Enabled immediate filtering support in `Excel` and `Checkbox` filter types, allowing filter operations to be applied instantly without requiring users to explicitly confirm their selection.
-- Enhanced the `Column Chooser` with immediate show and hide action support, so column visibility changes are reflected instantly when toggled, improving usability and interaction speed.
-- Added support for setting the Grid height using viewport height units, enabling better responsiveness and adaptability across different screen sizes.
-- Introduced support for displaying footer aggregate values while using column `virtualization`, ensuring accurate summary information even in highly optimized rendering scenarios.
-- Added a new `cellFocus` event that is triggered whenever a grid cell receives focus, providing better control for developers to handle focus-related interactions and improve accessibility.
-- Introduced `detailExpanded` and `detailCollapsed` events to notify when detail rows are expanded or collapsed, allowing developers to track and respond to detail row state changes effectively.
-
-### Grid
-
-#### Features
-
-- `#FB3775` - The `ODataV4` functionality has been enhanced, enabling you to invoke custom URLs for data fetching and CRUD actions.
-- Lazy load grouping with sorting performance has been improved, allowing you to handle large datasets without performance lag.
-- The Fluent 2 theme are now available in both light and dark modes on the EJ2 Grid. Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/fluent2/grid/overview).
-
+- **Localization** - Provides inherent support to localize the UI.

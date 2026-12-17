@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-## 35.2.17 (2026-12-08)
+## 36.1.28 (2026-12-17)
 
 Initial preview release of the Workflow Designer component.
 
@@ -20,6 +20,10 @@ Initial preview release of the Workflow Designer component.
 ### Fixed
 
 - Preserved structured AI responses when no text response is returned.
+- AI Assist now behaves as a conversational copilot: it answers questions in chat, asks at most three focused follow-up questions, and remembers confirmed requirements across messages.
+- AI Assist validates every generated workflow against the public workflow JSON contract, silently corrects recoverable problems (at most two internal corrections), and imports only fully valid workflows, restoring the previous workflow if the import fails.
+- AI-generated steps no longer carry invented sizes or appearance; the designer's normal defaults apply.
+- AI Assist sends smaller prompts, asks for the fewest steps that satisfy the request, asks the model to lay generated workflows out left to right with separate lanes for branches, no longer cancels detailed requests after two minutes, and reports cancellation, timeout, CORS, network, authentication, rate-limit, invalid-response, validation and import failures with separate messages.
 - Applied timeout handling to approval steps.
 - Closed approval and form prompts when execution is stopped.
 - Corrected inline credential validation.
@@ -29,7 +33,8 @@ Initial preview release of the Workflow Designer component.
 ### Known Limitations
 
 - The built-in runner is intended for design-time testing. Production workflow execution must be handled by the host application.
-- Multiple designers on the same page share the currently active locale.### Workflow Designer
+- Multiple designers on the same page share the currently active locale.
+- AI Assist builds custom steps in the same structure the designer saves (field values in `props`, field schema in `customProps`), so imported custom steps get their property-panel fields. It also uses Condition, Switch, Approve and Formatter steps where the request calls for them.### Workflow Designer
 
 The Workflow Designer component is used to build, visualize, and simulate automation workflows. It provides a canvas for arranging trigger, control-flow, and action steps, a property panel for configuring them, and a built-in simulation engine that executes the workflow while delegating real-world side effects to the host application.
 
@@ -42,7 +47,7 @@ The Workflow Designer component is used to build, visualize, and simulate automa
 - **Automatic Layout** - Flowchart layout arranges steps and connectors automatically based on the workflow structure.
 - **Toolbars** - A top toolbar and a canvas toolbar expose execution, layout, zoom, undo and redo, import, and export commands. A command palette provides keyboard access to the same actions.
 - **Simulation** - Workflows can be executed on the canvas with live step highlighting, configurable execution speed, real-time or accelerated delays, and start, stop, reset, resume, and run-from-step control.
-- **Host-Delegated Execution** - Steps whose effects belong to the host raise events that suspend the run until the host completes them. `approvalRequested`, `notifyRequested`, and `customExecutionRequested` are host-owned, while `apiRequestRequested` and `aiRequested` are raised alongside the built-in executors.
+- **Host-Delegated Execution** - Steps whose effects belong to the host raise events that suspend the run until the host completes them. `approvalRequested`, `notificationRequested`, and `customStepRequested` are host-owned, while `apiRequestRequested` and `aiRequested` are raised alongside the built-in executors.
 - **Simulation Log** - A collapsible, searchable log records every step execution with status and timing, and an execution details pane shows the input, output, and JSON context for any selected entry.
 - **Debugging** - Breakpoints, step inspection, pinned sample payloads, and replay of the last failed run support diagnosing workflow behaviour.
 - **Expressions and Runtime Context** - Step properties accept expressions that are resolved at run time against a shared runtime context holding trigger input, per-step responses, and user-defined variables. Secrets are redacted from logged output.

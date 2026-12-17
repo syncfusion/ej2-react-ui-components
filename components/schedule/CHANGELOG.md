@@ -2,6 +2,30 @@
 
 ## [Unreleased]
 
+## 36.1.28 (2026-12-17)
+
+### Schedule
+
+#### Features
+
+- Added support for undo and redo of appointment add, edit, delete, drag, resize, and clipboard actions, including recurring events. Enable it through the `enable` option of the `undoRedoSettings` property, and define the maximum number of history entries using `historyLimit`. The `UndoRedo` module needs to be injected to use this feature. When `allowKeyboardInteraction` is enabled, use `Ctrl + Z` to undo and `Ctrl + Y` or `Ctrl + Shift + Z` to redo.
+
+- Added support for synchronized Schedulers, allowing multiple Scheduler instances to keep their scroll positions in sync. Use the `scrollChange` event, which provides the current and previous positions, region, settled state, and cause, together with the `getScrollPosition` and `setScrollPosition` methods to mirror scrolling between Schedulers. Use the `scrollToTarget` method to scroll to a date, resource, or event. The `ScrollTracker` module needs to be injected to use this feature.
+
+- Added support for limiting what an appointment drag can change when resources are grouped, using the `eventDragRestriction` property. Set it to `Resource` to move appointments across resources only, `Time` to move them in time only within their own resource, or `None` (default) to allow both.
+
+- `#I618429` - Added the `groupIndex` value to the `dateHeaderTemplate` when the date header is grouped by resource. This enables resource-specific customization of date headers. Applicable only for `Day`, `Week`, `WorkWeek`, and `Agenda` views when resource-specific date headers are rendered.
+
+#### Breaking Changes
+
+- The built-in AI tool support has been removed from the Scheduler. Its AI tools are now provided by the `ScheduleWebMcp` module of the `@syncfusion/ej2-webmcp` package, with permissions, approval and rollback. Removed: the `WebMcpScheduler` module, the `enableWebMcp` and `webMcpSettings` properties, the `beforeWebMcpToolExecute` event, the `getWebMcpTools` method, and the `WebMcpTool`, `WebMcpToolExecuteEventArgs`, `SchedulerWebMcpSettings` and `SchedulerWebMcpSettingsModel` types, including the `webMcpSettings` tag directive for all supported frameworks. To migrate, replace `Schedule.Inject(WebMcpScheduler)` and `enableWebMcp: true` with `WebMcp.Inject(ScheduleWebMcp)` and `WebMcp.register(schedule, options)`, and replace `beforeWebMcpToolExecute` with the `onToolCall` and `onApprove` options of `WebMcp.register`.
+
+#### Bug fixes
+
+- `#I744881` - Fixed an issue where the virtual scroll position was not preserved during date navigation when `enablePersistence` was set to true.
+- `#I748623` - Fixed an issue where an empty `resourceHeaderTemplate` was rendered during scrolling when `enableLazyLoading` was set to true.
+- `#I753562` - Fixed an issue where appointment resizing did not work correctly when using timeline views with header rows.
+
 ## 35.2.17 (2026-12-08)
 
 ### schedule
@@ -76,14 +100,6 @@
 - Provided support for the event buffer feature to display configured `bufferBefore` and `bufferAfter` time reservations around appointments. The feature is supported on `Day`, `Week`, `WorkWeek`, `TimelineDay`, `TimelineWeek`, and `TimelineWorkWeek` views when `enableBuffer` is enabled with `TimeScale`.
 
 - Provided support for the current time indicator customization feature through the `currentTimeIndicatorSettings` property, offering per-aspect control over label visibility (`showTime`), line span (`showPreviousDates`), and stacking (`onTop`). The feature is supported on `Day`, `Week`, `WorkWeek`, `TimelineDay`, `TimelineWeek`, and `TimelineWorkWeek` views when `TimeScale` is enabled, and `showTimeIndicator` is set to `true`.
-
-- `#I618429` - Added the `groupIndex` value to the `dateHeaderTemplate` when the date header is grouped by resource. This enables resource-specific customization of date headers. Applicable only for `Day`, `Week`, `WorkWeek`, and `Agenda` views when resource-specific date headers are rendered.
-
-#### Bug fixes
-
-- `#I744881` - Fixed an issue where the virtual scroll position was not preserved during date navigation when `enablePersistence` was set to true.
-- `#I748623` - Fixed an issue where an empty `resourceHeaderTemplate` was rendered during scrolling when `enableLazyLoading` was set to true.
-- `#I753562` - Fixed an issue where appointment resizing did not work correctly when using timeline views with header rows.
 
 ## 34.2.6 (2026-09-01)
 

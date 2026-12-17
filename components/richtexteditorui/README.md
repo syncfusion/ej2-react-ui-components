@@ -76,13 +76,13 @@ Then add the following CSS reference to the `src/App.css` file:
 @import '../node_modules/@syncfusion/ej2-tailwind3-theme/styles/richtexteditor-ui/index.css';
 ```
 
-### Add the Modern Rich Text Editor component with the Slash Commands module
+### Add the Modern Rich Text Editor component with the Slash Commands extension
 
-Add the Modern Rich Text Editor component to the `src/App.tsx` file, independently register the `SlashCommand` module loaded by the wrapper, and add the control's HTML elements to the component:
+Add the Modern Rich Text Editor component to the `src/App.tsx` file, register the extensions the editor uses through the `extensions` property, and add the control's HTML elements to the component:
 
 ```tsx
 import './App.css';
-import { RichTextEditorUIComponent, Inject, SlashCommand} from '@syncfusion/ej2-react-richtexteditor-ui';
+import { RichTextEditorUIComponent, standardExtension } from '@syncfusion/ej2-react-richtexteditor-ui';
 
 function App() {
   const toolbarSettings = {
@@ -102,11 +102,9 @@ function App() {
       <RichTextEditorUIComponent
         id="editor"
         height="300px"
+        extensions={[standardExtension]}
         toolbarSettings={toolbarSettings}
-        slashCommandSettings={{ enable: true }}
-      >
-        <Inject services={[SlashCommand]} />
-      </RichTextEditorUIComponent>
+      ></RichTextEditorUIComponent>
     </div>
   );
 }
@@ -116,7 +114,7 @@ export default App;
 
 <blockquote>
     <p>ℹ️ <b>Note:</b></p>
-    <span>The example above registers only the required module (<code>SlashCommand</code>) to keep the bundle size small. For detailed information on module injection, refer to the Syncfusion<sup>®</sup> Modern Rich Text Editor <a href="https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor-ui/getting-started">Documentation</a>.</span>
+    <span>The example above registers the <code>standardExtension</code> preset, which loads every built-in extension, including the Slash Commands extension. Register only the extensions you need to keep the bundle size small. For detailed information on extension loading, refer to the Syncfusion<sup>®</sup> Modern Rich Text Editor <a href="https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor-ui/getting-started">Documentation</a>.</span>
 </blockquote>
 
 ### Run the application
@@ -131,8 +129,8 @@ Now, open your project in a browser, and the Modern Rich Text Editor will be dis
 
 The Modern Rich Text Editor component is also offered in the following list of frameworks.
 
-| [<img src="https://ej2.syncfusion.com/github/images/js.svg" height="50" />](https://www.syncfusion.com/javascript-ui-controls?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[JavaScript](https://www.syncfusion.com/javascript-ui-controls?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/angular-new.svg" height="50" />](https://www.syncfusion.com/angular-components/?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Angular](https://www.syncfusion.com/angular-components/?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/vue.svg" height="50" />](https://www.syncfusion.com/vue-ui-components?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Vue](https://www.syncfusion.com/vue-ui-components?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 
-| :-----: | :-----: | :-----: |
+| [<img src="https://ej2.syncfusion.com/github/images/angular-new.svg" height="50" />](https://www.syncfusion.com/angular-ui-components?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Angular](https://www.syncfusion.com/angular-ui-components?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;| [<img src="https://ej2.syncfusion.com/github/images/vue.svg" height="50" />](https://www.syncfusion.com/vue-ui-components?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Vue](https://www.syncfusion.com/vue-ui-components?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/netcore.svg" height="50" />](https://www.syncfusion.com/aspnet-core-ui-controls?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;[ASP.NET&nbsp;Core](https://www.syncfusion.com/aspnet-core-ui-controls?utm_medium=listing&utm_source=github)&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/netmvc.svg" height="50" />](https://www.syncfusion.com/aspnet-mvc-ui-controls?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;[ASP.NET&nbsp;MVC](https://www.syncfusion.com/aspnet-mvc-ui-controls?utm_medium=listing&utm_source=github)&nbsp;&nbsp; |
+:-----: | :-----: | :-----: | :-----: |
 
 ## 🏗️ Showcase samples
 
@@ -142,21 +140,43 @@ The Modern Rich Text Editor component is also offered in the following list of f
 
 ## ✨ Key features
 
+* **AI Assistant** - Chat with an AI writing assistant inside the editor, with Copy, Regenerate, Voice, conversation history, skills, and connectors support. It lets authors draft and rewrite content and insert the result directly into the document.
+
+* **Real-Time Collaboration** - Let several users edit the same document at once, with live state synchronization, presence indicators, and remote cursors. It supports shared authoring with changes visible to everyone.
+
+* **Comments** - Add, reply to, resolve, and manage comment threads within the editor. It supports feedback and discussion inside the document.
+
+* **Version History** - Capture, browse, compare, and restore document snapshots and revisions. It makes it easy to recover earlier versions of content.
+
+* **Track Changes** - Record insertions, deletions, and formatting changes, review them in a Changes panel, and accept or discard them one by one or in bulk. It supports review workflows for shared documents.
+
+* **Import and Export** - Import Word, HTML, and Markdown content, and export to Word, HTML, Markdown, and PDF. It moves content in and out of the editor while keeping its structure.
+
+* **Markdown Extension** - Edit, parse, and render Markdown natively, with live Markdown shortcuts and two-way Markdown input and output. It suits authors who write in Markdown.
+
+* **Paste Cleanup** - Clean content pasted from Word, Excel, Outlook, OneNote, Google Docs, Google Sheets, Apple apps, web pages, IDEs, Markdown, and plain text, with keep-format, clean-format, and plain-text modes. It keeps pasted content consistent with the editor's styles.
+
+* **Find and Replace** - Search the document and replace one match or all matches. It speeds up editing of long content.
+
+* **Mentions** - Type `@` to suggest users from a configurable data source and mention them in content. It tags people directly in the text.
+
+* **Source Code View** - Toggle an editable source view in JSON, HTML, or Markdown with the toolbar or Ctrl+Shift+H. Content is parsed, sanitized, and validated when the view closes; invalid content keeps the view open with an error and leaves the document unchanged. It lets advanced users edit markup safely.
+
 * **Rich Text Formatting** - Apply common text styles such as bold, italic, underline, strikethrough, subscript, superscript, fonts, and colors. It enables rich content authoring with a familiar formatting toolbar.
 
-* **Block Formatting** - Format content using headings, paragraphs, block quotes, code blocks, callouts, horizontal rules, and collapsible sections. It helps structure long-form documents with semantic blocks.
+* **Block Formatting** - Format content using headings, paragraphs, block quotes, code blocks, callouts, horizontal rules, and collapsible sections. It helps structure long-form documents with semantic blocks. Code blocks include a header with a Copy button and a Language Selector.
 
-* **Lists** - Create bulleted, numbered, and checklist lists with multiple styles and indentation support. They are useful for organizing steps, items, and tasks in content.
-
-* **Text Alignment** - Align content to the left, center, right, or justify. It supports consistent visual presentation across documents.
-
-* **Automatic Markdown Formatting** - Automatically apply rich text formatting when typing common Markdown syntax for headings, lists, emphasis, code, and other supported content. It bridges Markdown shortcuts with a WYSIWYG experience.
-
-* **Link Management** - Insert, edit, open, copy, and remove links using contextual editing actions. It keeps link references accurate and easy to manage.
+* **Table Editing** - Create and manage tables with row, column, header, cell formatting, alignment, and deletion options. It supports structured tabular content authoring. Enhancements include merging and splitting cells, table grippers, numbered rows, frozen headers, header row and column toggles, and progressive selection from a cell to the whole table with Ctrl+A.
 
 * **Image Editing** - Insert, update, replace, and remove images with support for captions, alt text, alignment, wrapping, and dimensions. It provides rich media control inside the editor.
 
-* **Table Editing** - Create and manage tables with row, column, header, cell formatting, alignment, and deletion options. It supports structured tabular content authoring.
+* **Link Management** - Insert, edit, open, copy, and remove links using contextual editing actions. It keeps link references accurate and easy to manage.
+
+* **Lists** - Create bulleted, numbered, and checklist lists with multiple styles and indentation support. They are useful for organizing steps, items, and tasks in content.
+
+* **Automatic Markdown Formatting** - Automatically apply rich text formatting when typing common Markdown syntax for headings, lists, emphasis, code, and other supported content. It bridges Markdown shortcuts with a WYSIWYG experience.
+
+* **Text Alignment** - Align content to the left, center, right, or justify. It supports consistent visual presentation across documents.
 
 * **Flexible Toolbar** - Configure automatic, expanded, multi-row, or scrollable toolbar layouts to suit different screen sizes and editing needs. It keeps the editing experience responsive and uncluttered.
 
@@ -164,13 +184,33 @@ The Modern Rich Text Editor component is also offered in the following list of f
 
 * **Slash Commands** - Quickly find and execute editor actions by typing `/` within the editing area. It enables keyboard-first content insertion and formatting.
 
+* **Emoji** - Insert emoji and special characters from the toolbar, the Emoji slash command, or colon suggestions, with search, categories, custom data, and recently used emoji. It adds expressive characters without leaving the editor.
+
+* **Format Painter** - Copy inline and block formatting from a selection and apply it to other content. It repeats a style without setting each option again.
+
+* **Video and Audio** - Insert, embed, and manage dedicated video and audio blocks. It brings media beyond images into the document.
+
 * **Undo and Redo** - Manage editing history with configurable undo and redo behavior. It improves editing confidence by making changes easier to correct.
 
 * **Keyboard Shortcuts** - Configure custom keyboard shortcuts to support efficient editing workflows. It helps power users move faster through content.
 
+* **Word and Character Counter** - Show word and character counts in real time as content changes. It helps with length limits.
+
+* **Print** - Print the editor content, formatted for the active editor, through the browser's print workflow. It produces a printable copy of the document.
+
+* **Full Screen and Resize** - Expand the editor to a distraction-free full-screen mode or resize the editing area. It gives more room for long documents.
+
+* **Line Height** - Configure and apply custom line spacing to text blocks. It matches the spacing that the target layout needs.
+
+* **Clear Format Settings** - Choose which inline formatting, block formatting, and protected marks Clear Format removes. It keeps formatting cleanup predictable.
+
+* **Form Validation** - Validate editor content inside HTML forms. It stops forms from submitting rich text that fails validation.
+
+* **Dialog Configuration** - Set `target`, `isModal`, and `zIndex` for the Image, Link, and Table dialogs. It places dialogs correctly in the host page layout.
+
 * **Placeholder and Read-only** - Display placeholder text for empty content and restrict editing when read-only mode is enabled. It supports templates, previews, and gated editing experiences.
 
-* **Module injection** - Module injection lets the editor load only the features that are needed. It helps reduce bundle size and keeps the component more efficient.
+* **Extensions** - Features load through the `extensions` property, so the editor includes only what you list. It helps reduce bundle size and keeps the component more efficient.
 
 * **ProseMirror-based engine** - Built on top of the Syncfusion Headless Editor, which uses ProseMirror for the underlying document model and editing engine. It provides a robust, extensible foundation for rich content.
 

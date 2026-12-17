@@ -5,6 +5,7 @@ export * from './axes-directive';
 export * from './striplines-directive';
 export * from './multilevellabels-directive';
 export * from './categories-directive';
+export * from './breaks-directive';
 export * from './rows-directive';
 export * from './columns-directive';
 export * from './rangecolorsettings-directive';

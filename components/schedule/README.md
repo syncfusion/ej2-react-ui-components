@@ -44,14 +44,7 @@ npm install @syncfusion/ej2-react-schedule
 Add CSS references needed for a Schedule in **src/App.css** from the **../node_modules/@syncfusion** package folder.
 
 ```css
-@import "../node_modules/@syncfusion/ej2-base/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-buttons/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-calendars/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-dropdowns/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-inputs/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-navigations/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-popups/styles/material.css";
-@import "../node_modules/@syncfusion/ej2-react-schedule/styles/material.css";
+@import "@syncfusion/ej2-material-theme/styles/schedule/index.css";
 ```
 
 ### Module injection

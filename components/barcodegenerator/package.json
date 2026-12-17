@@ -1,6 +1,6 @@
 {
 	"name": "@syncfusion/ej2-react-barcode-generator",
-	"version": "35.1.37",
+	"version": "36.1.1",
 	"description": "Barcode generator component is a pure JavaScript library which will convert a string to Barcode and show it to the user. This supports major 1D and 2D barcodes including coda bar, code 128, QR Code. for React",
 	"author": "Syncfusion Inc.",
 	"license": "SEE LICENSE IN license",
@@ -21,21 +21,6 @@
 		"@syncfusion/ej2-base": "*",
 		"@syncfusion/ej2-react-base": "*",
 		"@syncfusion/ej2-barcode-generator": "*"
-	},
-	"devDependencies": {
-		"@types/chai": "3.5.2",
-		"@types/es6-promise": "0.0.33",
-		"@types/jasmine": "2.8.22",
-		"@types/jasmine-ajax": "3.3.5",
-		"@types/react": "16.4.7",
-		"@types/react-dom": "16.9.7",
-		"@types/requirejs": "2.1.37",
-		"es6-promise": "^3.2.1",
-		"gulp": "^3.9.1",
-		"gulp-sass": "^3.1.0",
-		"gulp-typescript": "^3.1.6",
-		"requirejs": "^2.3.3",
-		"typescript": "2.3.4"
 	},
 	"scripts": {
 		"build": "gulp build"

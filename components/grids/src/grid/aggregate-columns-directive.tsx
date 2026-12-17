@@ -8,7 +8,7 @@ export interface AggregateColumnDirTypecast {
 }
 /**
  * `AggregateColumnDirective represent a aggregate column of the react Grid. 
- * ```tsx
+ * ```
  * <GridComponent dataSource={data} allowPaging={true} allowSorting={true}> 
  * <ColumnsDirective>
  * <ColumnDirective field='ID' width='100'></ColumnDirective>

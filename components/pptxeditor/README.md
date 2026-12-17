@@ -1,8 +1,8 @@
 # React PPTX Editor Component
 
-The [React PPTX Editor](https://www.syncfusion.com/pptx-editor-sdk/react-pptx-editor?utm_source=npm&utm_medium=listing&utm_campaign=react-pptx-editor-npm) component is a feature-rich UI component that enables you to view, navigate, present, print, and export PowerPoint presentations (PPTX) online without requiring Microsoft PowerPoint or server-side rendering services. Also known as the presentation viewer and editor, it provides a high-performance, accurate solution for displaying PPTX files directly in the browser with an intuitive user experience. In the initial phase, the SDK is available as a viewer only. Editing capabilities will be considered in a future phase.
+The [React PPTX Editor](https://www.syncfusion.com/pptx-editor-sdk/react-pptx-editor?utm_source=npm&utm_medium=listing&utm_campaign=react-pptx-editor-npm) is a feature-rich UI component that enables users to create, edit, view, navigate, present, print, and export PowerPoint presentations (PPTX) directly in the browser without requiring Microsoft PowerPoint or server-side rendering services. It provides a high-performance and accurate solution for working with PowerPoint presentations through an intuitive, browser-based user experience.
 
-This example demonstrates how to open and view PowerPoint presentations directly in the browser with high performance and accuracy. The PPTX Editor provides an intuitive user experience for navigating slides, presenting content, printing presentations, and exporting files. It supports essential PowerPoint elements and is optimized to efficiently handle both small and large presentations.
+This example demonstrates how to create, edit, and view PowerPoint presentations directly in the browser. The PPTX Editor provides comprehensive editing capabilities for slides, text, images, shapes, tables, and speaker notes, along with viewing, presenting, printing, and exporting features. It supports essential PowerPoint elements and is optimized to efficiently handle both small and large presentations.
 
 <p align="center">
   <a href="https://help.syncfusion.com/document-processing/powerpoint/pptx-editor/react/getting-started?utm_source=npm&utm_medium=listing&utm_campaign=react-pptx-editor-npm">Getting Started</a> .
@@ -63,6 +63,7 @@ import {
   Navigation,
   Print,
   SlideShow,
+  Editor,
   Inject
 } from '@syncfusion/ej2-react-pptxeditor';
 
@@ -70,7 +71,7 @@ function App() {
   return (
     <div className='control-section'>
         <PptxEditorComponent id='pptxEditor' documentPath='/documents/DefaultTemplate.pptx'>
-            <Inject services={[Toolbar, ThumbnailView, Magnification, Navigation, Print, SlideShow]} />
+            <Inject services={[Toolbar, ThumbnailView, Magnification, Navigation, Print, SlideShow, Editor]} />
         </PptxEditorComponent>
     </div>
   );
@@ -88,15 +89,21 @@ The PPTX Editor component is also offered in the following list of frameworks.
 
 ## Key features
 
-* Browser-based viewing - Open and view PowerPoint presentations directly in modern web browsers without installing Microsoft PowerPoint.
-* Rich slide rendering - Display slides containing text, images, shapes, tables, and other presentation elements with high fidelity.
-* Easy navigation - Move through slides using thumbnails, keyboard shortcuts, mouse interactions, or touch gestures.
-* Zoom support - Zoom in and out to review slide content with improved readability.
-* High performance - Utilize slide virtualization to quickly load and navigate large presentations.
-* Slideshow mode - Present slides in full-screen mode for a seamless presentation experience.
-* Speaker notes - View presentation notes alongside slides to assist during reviews and presentations.
-* Print support - Print presentations directly from the PPTX Editor.
-* Export support - Save and export presentations in PowerPoint (.pptx) format.
+*	**Browser-based editing and viewing** - Create, edit, and view PowerPoint presentations directly in modern web browsers without Microsoft PowerPoint.
+*	**Slide management** - Add, delete, and reorder slides using predefined layout options.
+*	**Text editing** - Add, edit, resize, move, and format text boxes and placeholders.
+*	**Shape and image editing** - Add, edit, resize, move, and delete shapes and images.
+*	**Table editing** - Create and modify tables, including editing cell content and managing rows and columns.
+*	**Rich formatting** - Apply font and paragraph formatting, including bold, italic, underline, alignment, bullets, numbering, and text colors.
+*	**Clipboard support** - Cut, copy, and paste presentation content.
+*	**Undo and redo** - Easily reverse or reapply recent changes.
+*	**Easy navigation** - Move through slides using thumbnails, keyboard shortcuts, mouse interactions, or touch gestures.
+*	**Zoom support** - Zoom in and out for improved slide readability.
+*	**High performance** - Utilize slide virtualization for efficient handling of large presentations.
+*	**Slideshow mode** - Present slides in full-screen mode.
+*	**Speaker notes** - View and edit presentation notes.
+*	**Print support** - Print presentations directly from the PPTX Editor.
+*	**Export support** - Download presentations in their original formats: `.pptx`, `.pptm`, `.potx`, and `.potm`.
 
 ## Resources
 
