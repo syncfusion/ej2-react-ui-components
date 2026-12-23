@@ -2,20 +2,47 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
 
 ### Spreadsheet
 
 #### Bug fixes
 
-- `#I894087` - Issue with "undo redo stack not maintained properly when the cell update is cancelled with the `beforeCellUpdate` event" has been resolved.
-- `#I894506` - Issue with "wrap text being incorrectly applied when pasting plain web text into a selected cell" has been resolved.
-- `#I894488` - Issue with "filter button not maintained properly while cell contains text overflow content" has been resolved.
-- `#I894489` - Issue with "text overflow into empty adjacent cells is lost after column A is widened and then narrowed back" has been resolved.
-- `I893733` - Issue with 'pasting multi-row data at a single cell in a filtered range loses values meant for filter-hidden rows' has been resolved.
-- `I893635` - Issue with 'values pasted when filter applied are not included properly in spreadsheet' has been resolved.
-- `#I894378` - Issue with "source cell value being removed during cut-paste when the paste operation is cancelled through the `beforeCellUpdate` event" has been resolved.
-- `#I894959` - Issue with "default checkbox label not being localized when the label text is empty" has been resolved.
+- `#I896659` - Issue with "rich text edits not being persisted when typing after clicking formatted text inside the cell editor" has been resolved.
+- `#I896656` - Issue with "stale rich-text content being displayed after rich text is removed or replaced in a cell" has been resolved.
+- `#I889330` - Issue with "formula result cell formatting incorrectly changing to Percentage after loading a workbook through `openFromJson` with custom server-side processing" has been resolved.
+- `#I896178` - Issue with "where the `actionComplete` event was not triggered when note visibility was changed using Show/Hide Note or Show All Notes" has been resolved.
+- `#I895892` - Issue with "Replace All not finding matches for `upper-case` or `mixed-case` search text when Match Entire Cell Contents is enabled and Match Case is disabled in the Spreadsheet" has been resolved.
+- `#I895833` - Issue with "where notes with duplicate ids shared note boxes and connectors across multiple Spreadsheet instances on the same page" has been resolved.
+- `#I895806` - Issue with "where newly added or edited note content was lost when focus moved outside the spreadsheet" has been resolved.
+- `#I896586` - Issue with "stale overflow text being displayed while editing long unwrapped cell content with backspace" has been resolved.
+- `#I896656` - Issue with "gridlines remaining hidden after decreasing font size of overflowing text" has been resolved.
+- `#I896297` - Issue with "formula reference returning `#REF!` after sheet deletion" has been resolved.
+- `#I895494` - Issue with "cell values being lost or replaced with an empty value when typing quickly and pressing the enter key immediately" has been resolved.
+
+## 35.1.46 (2026-11-11)
+
+### Spreadsheet
+
+#### Bug fixes
+
+- `#I881010` - Issue with "selection misalignment due to a thick top border when using merged cells with lesser row height" has been resolved.
+
+## 35.1.41 (2026-10-20)
+
+### Spreadsheet
+
+#### Bug fixes
+
+- `#I876660` - Issue with "previously hidden file menu items become visible after adding a cell comment and opening the comments review pane" has been resolved.
+
+## 35.1.40 (2026-10-13)
+
+### Spreadsheet
+
+#### Features
+
+- Introduced client-side import and export support in Spreadsheet, enabling to open and save `.xlsx` files directly on the client side without requiring server-side `openUrl` and `saveUrl` endpoints.
 
 ## 32.1.20 (2025-12-23)
 
@@ -425,7 +452,7 @@
 - `SF-367009` - Scrolling is not proper after filtering the data with freeze row issue resolved.
 - `SF-362961` - Formula cell reference not updated properly for other sheets while inserting rows issue resolved.
 - `SF-362920` - Cell value is updated while selecting the find next button issue resolved.
-- `SF-362962` - Undo and redo actions show invalid expressions in some cases issue resolved.
+- `SF-362962` - Undo and redo actions show invalid expressions in some cases issue resolved.
 - `SF-359655` - Improvement for find and replace functionality with locked cells provided.
 - `SF-362996` - Invalid error when formula range is updated issue resolved.
 
@@ -710,7 +737,7 @@
 - `I321503` - Formula value not updated while changing its dependent cell, Add / delete rows and columns not updated the formula reference, Renamed sheet not updated in formula reference and Alignment issues while switching between sheets issues resolved.
 - `I339957` - Copy method not working while pasting the copied data using `ctrl+v` action issue resolved.
 - `I339531` - Insert column and cut / paste column actions not updated the range data issue resolved.
-- `I338070` - Merged cells copy and paste the whole row issue has been fixed.
+- `I338070` - Merged cells copy and paste the whole row issue has been fixed.
 
 ## 19.2.60 (2021-09-07)
 
@@ -719,7 +746,7 @@
 #### New Features
 
 - `I329743` - Provided the support to use a defined name as the source for the list type data validation.
-- `I334078` - Provided the support to get information about the width of the column and the height of the row.
+- `I334078` - Provided the support to get information about the width of the column and the height of the row.
 
 #### Bug Fixes
 
@@ -1431,7 +1458,22 @@ The Spreadsheet is an user interactive component to organize and analyze data in
 - **Save:** Provides option to save spreadsheet data as excel file.
 - **RTL:** Provides right-to-left mode which aligns content in the spreadsheet component from right to left.
 - **Localization:** Provides inherent support to localize the UI.
-- **Accessibility:** Provides with built-in accessibility support which helps to access all the spreadsheet component features using the keyboard, screen readers, or other assistive technology devices.## 31.2.18 (2025-12-09)
+- **Accessibility:** Provides with built-in accessibility support which helps to access all the spreadsheet component features using the keyboard, screen readers, or other assistive technology devices.## 36.1.28 (2026-12-17)
+
+### Spreadsheet
+
+#### Bug fixes
+
+- `#I894087` - Issue with "undo redo stack not maintained properly when the cell update is cancelled with the `beforeCellUpdate` event" has been resolved.
+- `#I894506` - Issue with "wrap text being incorrectly applied when pasting plain web text into a selected cell" has been resolved.
+- `#I894488` - Issue with "filter button not maintained properly while cell contains text overflow content" has been resolved.
+- `#I894489` - Issue with "text overflow into empty adjacent cells is lost after column A is widened and then narrowed back" has been resolved.
+- `I893733` - Issue with 'pasting multi-row data at a single cell in a filtered range loses values meant for filter-hidden rows' has been resolved.
+- `I893635` - Issue with 'values pasted when filter applied are not included properly in spreadsheet' has been resolved.
+- `#I894378` - Issue with "source cell value being removed during cut-paste when the paste operation is cancelled through the `beforeCellUpdate` event" has been resolved.
+- `#I894959` - Issue with "default checkbox label not being localized when the label text is empty" has been resolved.
+
+## 31.2.18 (2025-12-09)
 
 ### Spreadsheet
 
@@ -1453,7 +1495,8 @@ The Spreadsheet is an user interactive component to organize and analyze data in
 
 #### Bug Fixes
 
-- `#I450818` - Issue with "`IFERROR` formula does not return the specified error message when performing arithmetic operations on a string value" has been resolved.- `#I453353` - Issue with "`SMALL` function causes the spreadsheet to hang while referring to an empty cell in the range" has been resolved.
+- `#I450818` - Issue with "`IFERROR` formula does not return the specified error message when performing arithmetic operations on a string value" has been resolved.
+- `#I453353` - Issue with "`SMALL` function causes the spreadsheet to hang while referring to an empty cell in the range" has been resolved.
 
 ## 21.1.37 (2023-03-29)
 
@@ -1461,7 +1504,7 @@ The Spreadsheet is an user interactive component to organize and analyze data in
 
 #### Bug Fixes
 
-- `#I446539` - Issue with "chart is not inserted properly and throws exception on exporting while selecting the range in reverse order" has been resolved.
+- `#I446539` - Issue with "chart is not inserted properly and throws exception on exporting while selecting the range in reverse order" has been resolved.
 
 ## 21.1.35 (2023-03-23)
 

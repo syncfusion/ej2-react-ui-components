@@ -2,9 +2,13 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
 
 ### Kanban
+
+#### Bug Fix
+
+- `#I898043` - Resolved an issue where the swimlane overlay background appeared transparent in dark mode with the Bootstrap 5.3 theme in the Kanban.
 
 #### Breaking Changes
 

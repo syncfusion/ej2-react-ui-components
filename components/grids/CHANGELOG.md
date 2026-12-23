@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## 36.1.30 (2026-12-23)
+
+### Grid
+
+#### Bug Fixes
+
+- `#I896983` - Resolved an issue where column formats were not applied when dynamically updating columns and the dataSource.
+- `#I898102` - Fixed an issue where the `Between` operator did not correctly filter date values in menu filtering.
+- `#I896985` - Fixed an issue where `colSpan` was not applied correctly when multiple columns were hidden.
+
 ## 36.1.28 (2026-12-17)
 
 ### Grid

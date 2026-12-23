@@ -2,18 +2,44 @@
 
 ## [Unreleased]
 
+## 36.1.30 (2026-12-23)
+
+### Diagram
+
+#### New Features
+
+- `#FB73864` - **UML Communication Diagram:** Introduced support for UML Communication Diagrams using the `umlCommunicationDiagramModel` property to define `participants`, communication `links`, and numbered `messages`. Supports multiple messages in either direction on a single link, synchronous, asynchronous, and reply message types, automatic message positioning, and runtime modifications through the `addCommunicationElement` and `updateCommunicationElement` methods.
+- `#FB73864` - **UML State Machine Diagram:** Introduced support for UML State Machine Diagrams using the `umlStateMachineDiagramModel` property to define `states`, `transitions`, and `regions`. Supports UML-specific shapes, composite and nested states, transition behaviors, and runtime updates through `addStateMachineElement` and `updateStateMachineElement` methods.
+
+#### Bug Fixes
+
+- `#I896707` - Improved connector to port connectivity at different zoom levels, ensuring connections snap to the nearest available port when the diagram is zoomed out.
+
 ## 36.1.28 (2026-12-17)
 
 ### Diagram
 
 #### New Features
 
-- Provided support to configure the mouse-wheel scroll step through the `scrollSettings.mouseWheelScrollStep` property.
-- Provided support for physical ruler measurement units through the `rulerSettings.measurementUnit` property, grid and snap alignment to the ruler through `snapSettings.alignToRulerUnit`, and unit conversion through the `convertUnit` method.
+- Provided support to import and export BPMN 2.0 diagrams through the `importFromBpmn` and `exportToBpmn` methods. Import supports BPMN XML provided as a string or Blob, while export supports BPMN XML generation and download. Import and export progress can be tracked through the `diagramImporting` and `diagramExporting` events.
+- `#FB73027`- Added support to customize the mouse wheel scrolling speed in the Diagram component using the `mouseWheelScrollStep` property, allowing users to control the scroll distance for each mouse wheel movement.
 
 #### Breaking Changes
 
 - The built-in `WebMCP` support is removed from the Diagram. The `enableWebMcp` and `webMcpSettings` properties, the `beforeWebMcpToolExecute` event, the `getWebMcpTools` and `registerWebMcpTools` methods, the `WebMcpDiagram` module, `WebMcpDiagramSettings` and the `WebMcpTool`, `WebMcpToolResponse` and `WebMcpToolExecuteEventArgs` interfaces no longer exist. Use the `@syncfusion/ej2-webmcp` package instead: `WebMcp.Inject(DiagramWebMcp); WebMcp.register(diagram, options);`.
+
+## 35.2.12 (2026-11-18)
+
+### Diagram
+
+#### New Features
+
+- `#FB75890` - The Diagram component now supports restricting the negative coordinate region from entering the viewport during scrolling and panning using the `restrictNegativeAxis` property.
+- Provided support for physical ruler measurement units through the rulerSettings.measurementUnit property. Users can now display rulers in Pixel, Point, Inch, Millimeter (MM), and Centimeter (CM) units, and convert values between supported measurement units using the convertUnit method.
+
+#### Bug Fixes
+
+- `#I888860` - Resolved an issue where connectors could not be drawn from node user handles within a swimlane.
 
 ## 32.1.19 (2025-12-16)
 

@@ -2,13 +2,23 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
 
 ### RichTextEditorUI
 
 #### Features
 
-- **AI Assistant:** Provides an interactive chat interface with AI-powered writing capabilities, including Copy, Regenerate, Voice, Conversation History, Skills, and Connectors support. The RTE UI also provides custom Insert and Replace actions to apply AI-generated content directly to the editor.
+- **Table Freeze Row:** Keeps table header rows visible during editor scrolling, with `pushOff` as the default mode and `none` to disable freezing, configurable through `tableSettings.freezeRowMode`.
+- **Table Row Numbers:** Displays visual row numbers in tables that can be enabled through `tableSettings.showRowNumbers`, disabled by default, or toggled using the table Quick Toolbar.
+
+A Schema based Rich Text Editor which handles the content making needs.## 36.1.28 (2026-12-17)
+
+### RichTextEditorUI
+
+#### Features
+
+- **AI Assistant:** Provides an interactive chat interface with AI-powered writing capabilities, including Copy, Regenerate, Conversation History, Skills, and Connectors support. The RTE UI also provides custom Insert and Replace actions to apply AI-generated content directly to the editor.
+- **Real-Time Collaboration:** Enable simultaneous editing by multiple users with live state synchronization, shared presence indicators, and remote cursors.
 - **Real-Time Collaboration:** Enable simultaneous editing by multiple users with live state synchronization, shared presence indicators, and remote cursors.
 - **Version History:** Capture, browse, compare, and restore historical document snapshots and revisions.
 - **Track Changes:** Record insertions, deletions, and formatting changes, review modifications in a dedicated Changes panel, and accept or discard individual changes or all changes in bulk.
@@ -20,7 +30,7 @@
 - **Paste Cleanup:** Clean content pasted from Word, Excel, Outlook, OneNote, Google Docs, Google Sheets, Apple apps, web pages, IDEs, Markdown, and plain text. Supports keep-format, clean-format, and plain-text modes, an optional paste prompt, `beforePasteCleanup` and `afterPasteCleanup` events, and local image processing with upload progress, retry, and cancel options.
 - **Format Painter:** Copy inline and block-level formatting from a source selection and apply it to target text selections.
 - **Markdown Extension:** Edit, parse, and render Markdown natively within the editor, with support for real-time Markdown shortcuts, live formatting conversion, and bidirectional Markdown input and output.
-- **Table Enhancements:** Easily insert rows and columns, merge and split cells, use table grippers, numbered rows, and frozen headers, toggle header rows and columns, configure default header initialization, and progressively select content from a cell to the entire table using Ctrl+A.
+- **Table Enhancements:** Create and manage tables with options to add or delete rows and columns, merge or split cells, toggle header rows and columns, and customize cell backgrounds, borders, alignment, and formatting. Resize columns, use table grippers to select and manipulate rows and columns, progressively select content from a single cell to the entire table using Ctrl+A, organize structured information efficiently, maintain consistent table layouts, and improve content readability.
 - **Print:** Trigger the browser's print workflow with content formatted for the active editor.
 - **Word and Character Counter:** Track word and character counts in real time as document content changes.
 - **Full Screen & Resize:** Expand the editor into a distraction-free full-screen mode or dynamically adjust the editing area's dimensions.
@@ -33,7 +43,7 @@
 - **Dialog Settings Enhancements:** Added support for configuring `target`, `isModal`, and `zIndex` properties across dialog modules, including Image, Link, and Table dialogs.
 - **Form Validation Support:** Added integration with form validation workflows, enabling validation of editor content within HTML forms.
 
-A Schema based Rich Text Editor which handles the content making needs.#### Breaking API changes
+#### Breaking API changes
 
 1. **Renamed public properties:** Renamed two top-level public properties on `RichTextEditorUI` to state-based camelCase names that follow DOM API conventions:
    - `enable` → `enabled`

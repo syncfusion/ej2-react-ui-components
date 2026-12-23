@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## 36.1.30 (2026-12-23)
+
+### MultiColumn ComboBox
+
+#### Bug Fixes
+
+- `#I900466` - Resolved an accessibility issue by adding aria-hidden to the decorative dropdown icon to prevent unnecessary screen reader announcements.
+
 ## 27.1.48 (2024-09-18)
 
 ### MultiColumn ComboBox

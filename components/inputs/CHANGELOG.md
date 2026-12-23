@@ -2,7 +2,13 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
+
+### Input
+
+#### Bug Fixes
+
+- `#I900466` - Resolved an accessibility issue by adding aria-hidden to the decorative icon to prevent unnecessary screen reader announcements.
 
 ### ColorPicker
 

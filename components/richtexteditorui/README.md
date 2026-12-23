@@ -1,4 +1,4 @@
-# React Modern Rich Text Editor
+# React Rich Text Editor | Modern WYSIWYG Editor
 
 > **Using this package with an AI coding agent**
 >
@@ -14,7 +14,7 @@
 >
 > **Platform reference:** [https://ai.syncfusion.com/react/llms.txt](https://ai.syncfusion.com/react/llms.txt)
 
-The [React Modern Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/react-rich-text-editor-ui) introduces a modern, extensible WYSIWYG editing experience built on the **Headless Editor**, with **ProseMirror** providing the underlying document model and editing engine. It is designed for applications such as document authoring, email composition, CMS platforms, blogs, knowledge bases, messaging, and business applications, providing a flexible foundation for creating and managing rich content.
+The Syncfusion [React Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/react-modern-rich-text-editor?utm_medium=listing&utm_source=github) is a modern rich text editor and WYSIWYG HTML editor component built on the **Headless Editor** with **ProseMirror**. It includes an AI assistant, real-time collaboration, comments, track changes, version history, mentions, slash commands and Markdown support. Use it for document authoring, email composition, CMS platforms, blogs, knowledge bases and messaging.
 
 <div align="center">
     <h4>
@@ -129,8 +129,10 @@ Now, open your project in a browser, and the Modern Rich Text Editor will be dis
 
 The Modern Rich Text Editor component is also offered in the following list of frameworks.
 
-| [<img src="https://ej2.syncfusion.com/github/images/angular-new.svg" height="50" />](https://www.syncfusion.com/angular-ui-components?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Angular](https://www.syncfusion.com/angular-ui-components?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;| [<img src="https://ej2.syncfusion.com/github/images/vue.svg" height="50" />](https://www.syncfusion.com/vue-ui-components?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Vue](https://www.syncfusion.com/vue-ui-components?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/netcore.svg" height="50" />](https://www.syncfusion.com/aspnet-core-ui-controls?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;[ASP.NET&nbsp;Core](https://www.syncfusion.com/aspnet-core-ui-controls?utm_medium=listing&utm_source=github)&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/netmvc.svg" height="50" />](https://www.syncfusion.com/aspnet-mvc-ui-controls?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;[ASP.NET&nbsp;MVC](https://www.syncfusion.com/aspnet-mvc-ui-controls?utm_medium=listing&utm_source=github)&nbsp;&nbsp; |
+| [<img src="https://ej2.syncfusion.com/github/images/angular-new.svg" height="50" />](https://www.syncfusion.com/rich-text-editor-sdk/angular-modern-rich-text-editor?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Angular](https://www.syncfusion.com/rich-text-editor-sdk/angular-modern-rich-text-editor?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;| [<img src="https://ej2.syncfusion.com/github/images/vue.svg" height="50" />](https://www.syncfusion.com/rich-text-editor-sdk/vue-modern-rich-text-editor?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Vue](https://www.syncfusion.com/rich-text-editor-sdk/vue-modern-rich-text-editor?utm_medium=listing&utm_source=github)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/netcore.svg" height="50" />](https://www.syncfusion.com/rich-text-editor-sdk/aspnet-core-modern-rich-text-editor?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;[ASP.NET&nbsp;Core](https://www.syncfusion.com/rich-text-editor-sdk/aspnet-core-modern-rich-text-editor?utm_medium=listing&utm_source=github)&nbsp;&nbsp; | [<img src="https://ej2.syncfusion.com/github/images/netmvc.svg" height="50" />](https://www.syncfusion.com/rich-text-editor-sdk/aspnet-mvc-rich-text-editor?utm_medium=listing&utm_source=github)<br/>&nbsp;&nbsp;[ASP.NET&nbsp;MVC](https://www.syncfusion.com/rich-text-editor-sdk/aspnet-mvc-rich-text-editor)?utm_medium=listing&utm_source=github&nbsp;&nbsp; |
 :-----: | :-----: | :-----: | :-----: |
+
+**npm packages:** [JavaScript](https://www.npmjs.com/package/@syncfusion/ej2-richtexteditor-ui) | [Angular](https://www.npmjs.com/package/@syncfusion/ej2-angular-richtexteditor-ui) | [Vue](https://www.npmjs.com/package/@syncfusion/ej2-vue-richtexteditor-ui)
 
 ## 🏗️ Showcase samples
 

@@ -2,23 +2,13 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
 
 ### DocumentEditor
 
 #### Bug Fixes
 
--`#I893980` - Resolved an issue where the Leader Lines property in charts was not preserved during export.
--`#I894053` - Fixed an issue where pie chart formatting was not preserved during import.
--`#I894392` - Resolved an issue where the data label color in charts changed after export.
--`#I890541` - Fixed an issue where paragraph spacing in RTF documents was preserved differently compared to Microsoft Word in Document Editor.
-
-#### Features
-
--`#I866057`, `#I870669`, `#I870779`, `#I246473`, `#F142060` - Enhanced client-side PDF export to preserve text as searchable and selectable content when converting Word documents to PDF in the browser. Explore the documentation [here](https://help.syncfusion.com/document-processing/word/word-processor/react/how-to/export-document-as-pdf).
--`#I289847`, `#I286861`, `#I263730`, `#I261935`, `#I252229`, `#I252003`, `#I250307` - Enhanced client-side document processing to open DOCX and HTML files directly in the browser, reducing server-side dependencies.
--`#I442543`, `#I500961`, `#I626923`, `#I693251`, `#I733922`, `#I752803`, `#I845980` - Added an AutoCorrect option to automatically capitalize the first letter of a sentence after supported sentence delimiters. Explore the documentation [here](https://help.syncfusion.com/document-processing/word/word-processor/react/text-format#capitalize-first-letter-of-sentences).
--`#I700845`, `#I725111`, `#I741727`, `#I745010`, `#I751079`, `#I756954`, `#I757379`, `#I765075`, `#I790844` - Enhanced paste functionality to support pasting content directly from the context menu.
+-`#I896617` - Fixed an issue where tracked paragraph revisions were not preserved when reopening the document from stored actions.
 
 ## 34.2.6 (2026-09-01)
 

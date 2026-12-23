@@ -2,7 +2,13 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
+
+### ListBase
+
+#### Bug Fixes
+
+- `#I895380` -  Resolved an issue where dragging and dropping items between `ListBox` components caused duplicate entries.
 
 ### ListView
 

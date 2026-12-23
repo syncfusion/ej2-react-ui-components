@@ -2,6 +2,24 @@
 
 ## [Unreleased]
 
+## 36.1.30 (2026-12-23)
+
+### Schedule
+
+#### Bug fixes
+
+- `#I895444` - Fixed an issue where a script error occurred, in Timeline views with grouped resources when the resources were rebound or the Scheduler was resized while resource data was still loading.
+
+- `#FB76926`- Fixed an issue where the built-in toolbar items (`Previous`, `Next`, `Today`, `NewEvent`, `DateRangeText`, and `Views`) stopped working when a custom `cssClass` was set on them in `toolbarItems`. The custom class is now added to the built-in class instead of replacing it.
+
+- `#I744881` - Fixed an issue where the virtual scroll position was not preserved during date navigation when `enablePersistence` was set to true.
+- `#I748623` - Fixed an issue where an empty `resourceHeaderTemplate` was rendered during scrolling when `enableLazyLoading` was set to true.
+- `#I753562` - Fixed an issue where appointment resizing did not work correctly when using timeline views with header rows.
+
+#### Features
+
+- `#I618429` - Added the `groupIndex` value to the `dateHeaderTemplate` when the date header is grouped by resource. This enables resource-specific customization of date headers. Applicable only for `Day`, `Week`, `WorkWeek`, and `Agenda` views when resource-specific date headers are rendered.
+
 ## 36.1.28 (2026-12-17)
 
 ### Schedule
@@ -14,17 +32,9 @@
 
 - Added support for limiting what an appointment drag can change when resources are grouped, using the `eventDragRestriction` property. Set it to `Resource` to move appointments across resources only, `Time` to move them in time only within their own resource, or `None` (default) to allow both.
 
-- `#I618429` - Added the `groupIndex` value to the `dateHeaderTemplate` when the date header is grouped by resource. This enables resource-specific customization of date headers. Applicable only for `Day`, `Week`, `WorkWeek`, and `Agenda` views when resource-specific date headers are rendered.
-
 #### Breaking Changes
 
 - The built-in AI tool support has been removed from the Scheduler. Its AI tools are now provided by the `ScheduleWebMcp` module of the `@syncfusion/ej2-webmcp` package, with permissions, approval and rollback. Removed: the `WebMcpScheduler` module, the `enableWebMcp` and `webMcpSettings` properties, the `beforeWebMcpToolExecute` event, the `getWebMcpTools` method, and the `WebMcpTool`, `WebMcpToolExecuteEventArgs`, `SchedulerWebMcpSettings` and `SchedulerWebMcpSettingsModel` types, including the `webMcpSettings` tag directive for all supported frameworks. To migrate, replace `Schedule.Inject(WebMcpScheduler)` and `enableWebMcp: true` with `WebMcp.Inject(ScheduleWebMcp)` and `WebMcp.register(schedule, options)`, and replace `beforeWebMcpToolExecute` with the `onToolCall` and `onApprove` options of `WebMcp.register`.
-
-#### Bug fixes
-
-- `#I744881` - Fixed an issue where the virtual scroll position was not preserved during date navigation when `enablePersistence` was set to true.
-- `#I748623` - Fixed an issue where an empty `resourceHeaderTemplate` was rendered during scrolling when `enableLazyLoading` was set to true.
-- `#I753562` - Fixed an issue where appointment resizing did not work correctly when using timeline views with header rows.
 
 ## 35.2.17 (2026-12-08)
 

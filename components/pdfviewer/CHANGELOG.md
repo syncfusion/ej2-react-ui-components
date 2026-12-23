@@ -2,6 +2,23 @@
 
 ## [Unreleased]
 
+## 36.1.30 (2026-12-23)
+
+### PDF Viewer
+
+#### Features
+
+- `#I891355` - Event Support for Signature and Initial `Dialogs` - Added event support for signature and initial `dialogs`, enabling developers to monitor and handle various stages of dialog interactions. The newly introduced events include `signatureDialogCreated`, `signatureDialogBeforeOpen`, `signatureDialogAfterOpen`, `signatureDialogBeforeClose`,`signatureDialogAfterClose`, `signatureDialogCreateButtonClick`, `signatureDialogCancelButtonClick`, `signatureDialogClearButtonClick`, and `signatureDialogTabChange`. These events allow developers to implement custom logic during dialog initialization, opening, closing, button interactions, and tab navigation, providing greater flexibility and control over signature and initial dialog workflows.
+- `#I891355` - Fit Mode Settings for Initial Fields - Added separate `fitMode` configuration support for initial fields, allowing developers to independently control the fitting behavior of signature and initial fields. With this enhancement, developers can configure distinct fit modes for signature and initial fields based on their requirements.
+- `#I891355` - Hide the Download Menu Item in the Mobile Toolbar - Added support for hiding the Download menu item in the mobile toolbar without affecting the functionality of the `saveAsBlob` method. This enhancement allows developers to control the visibility of the Download option in the mobile interface while preserving programmatic access to PDF document data through `saveAsBlob`. It provides greater flexibility in customizing the mobile toolbar without impacting existing document-saving workflows.
+- Save Signature and Save Initial Checkboxes in a Checked and Disabled State - Added support for displaying the Save Signature and Save Initial checkboxes as checked and disabled in the signature dialog, ensuring that both options remain selected and cannot be modified by users.
+
+#### Bug Fixes
+
+- `I900407` - Fixed an issue where `showToolbarItem('DownloadOption', false)` did not hide the Download option in mobile mode.
+- `I896181` - Resolved an issue where annotations shifted from their original positions or disappeared at higher zoom levels in PDF documents with large page dimensions.
+- Fixed an issue where the PDF Viewer `ReadOnlySettings` did not prevent users from interacting with form fields.
+
 ## 36.1.28 (2026-12-17)
 
 ### PDF Viewer

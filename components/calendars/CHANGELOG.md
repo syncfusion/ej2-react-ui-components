@@ -2,13 +2,15 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
 
 ### DateRangePicker
 
 #### Bug Fixes
 
 - `#I753728` - Fixed an issue where the date range picker with the preset range popup would open behind the drawer.
+
+- `#I893913` - The issue with "DateRangePicker marks reactive form control as touched on popup open via icon click" has been resolved.
 
 ## 31.1.17 (2025-09-05)
 

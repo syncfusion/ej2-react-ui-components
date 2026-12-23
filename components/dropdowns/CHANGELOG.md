@@ -2,7 +2,33 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
+
+### ComboBox
+
+#### Bug Fixes
+
+- `#I891770`, `#I891416` - Fixed multiple accessibility issues in Dropdown components related to ARIA labels, popup naming, and ARIA attribute handling.
+
+### DropDownList
+
+#### Bug Fixes
+
+- `#I896908` - Fixed the issue where the DropDownList filter popup closed right after opening when the control was partially visible in the viewport with `allowFiltering` enabled.
+
+- `#I891770`, `#I891416` - Fixed multiple accessibility issues in Dropdown components related to ARIA labels, popup naming, and ARIA attribute handling.
+
+### MultiSelect
+
+#### Bug Fixes
+
+- `#I891770`, `#I891416` - Fixed multiple accessibility issues in Dropdown components related to ARIA labels, popup naming, and ARIA attribute handling.
+
+### ListBox
+
+#### Bug Fixes
+
+- `#I895380` -  Resolved an issue where dragging and dropping items between `ListBox` components caused duplicate entries.
 
 ### Mention
 

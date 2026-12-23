@@ -2,13 +2,31 @@
 
 ## [Unreleased]
 
-## 36.1.28 (2026-12-17)
+## 36.1.30 (2026-12-23)
+
+### Toolbar
+
+#### Bug Fixes
+
+- `#I897746` - Fixed an issue where the `hideItem` method hid the wrong item when items with separators overflowed into the popup.
 
 ### Tab
 
 #### Bug Fixes
 
 - `#I736712` - Fixed an issue where the `getItemIndex` method returned an incorrect tab item index when tab items were dynamically shown or hidden.
+
+### Carousel
+
+#### Bug Fixes
+
+- `#I898218` - Fixed an issue where an empty or multi-class `cssClass` value threw an error during render, destroy and property change, which interrupted destroy.
+
+### TreeView
+
+#### Bug Fixes
+
+- `#I896901` - Fixed an issue where the expand/collapse icon appeared misaligned in touch mode when Arabic localization was applied.
 
 ## 30.2.5 (2025-08-13)
 

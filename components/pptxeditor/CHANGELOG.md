@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## 36.1.30 (2026-12-23)
+
+### PPTX Editor
+
+#### Bug Fixes
+
+- Resolved an issue where new slide insertion was not working properly on the Vue 3 platform.
+- Fixed the slide background flickering issue that occurred while editing tables.
+
 ## 36.1.28 (2026-12-17)
 
 ### PPTX Editor
