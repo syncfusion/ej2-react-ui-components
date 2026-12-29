@@ -2,11 +2,29 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### Grid
+
+#### Bug Fixes
+
+- `#I902091` - Fixed an issue where selecting the `Between` operator in the `Menu` filter caused a script error for date columns configured with a skeleton format.
+- `#I902124` - Fixed an issue where the `Excel` filter displayed field values instead of the corresponding foreign key values.
+- `#I901448` - Fixed an issue where searching for string date values in a `DateOnly` column did not return matching records.
+- `#I901096` - Removed the `@hidden` annotation from the public `preventFocus` property.
+- `#I901447` - Fixed an issue where a script error occurred when searching using a field that exists in the `dataSource` but is not defined in the columns.
+
 ## 36.1.30 (2026-12-23)
 
 ### Grid
 
 #### Bug Fixes
+
+- `#I896983` - Resolved an issue where column formats were not applied when dynamically updating columns and the dataSource.
+- `#I898102` - Fixed an issue where the `Between` operator did not correctly filter date values in menu filtering.
+- `#I896985` - Fixed an issue where `colSpan` was not applied correctly when multiple columns were hidden.
+- Fixed an issue where the scroll height was not updated after a group caption was opened when `virtualization` and `grouping` were enabled with the group expansion option set to collapsed.
+- Fixed an issue where expanding a group caption rendered all child rows in the DOM instead of only the rows of the current virtual page.
 
 - `#I896983` - Resolved an issue where column formats were not applied when dynamically updating columns and the dataSource.
 - `#I898102` - Fixed an issue where the `Between` operator did not correctly filter date values in menu filtering.

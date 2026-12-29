@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### Schedule
+
+#### Bug fixes
+
+- `#I895455` - Fixed issues where an exception occurred when the `views`, `currentView`, and `toolbarItems` properties were changed together at runtime, and resource header cells lacked an `aria-label` identifying the resource name.
+
+- `#I898011` - Fixed an issue where the Schedule resource tree popup overlay background appeared transparent instead of semi-transparent black in the Bootstrap 5.3 dark theme.
+
 ## 36.1.30 (2026-12-23)
 
 ### Schedule

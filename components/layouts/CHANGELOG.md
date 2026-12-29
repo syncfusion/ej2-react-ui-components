@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### Card
+
+#### Bug Fixes
+
+- `#I897897` - Fixed an issue where overlay backgrounds appeared transparent in dark mode with the Bootstrap 5.3 theme.
+
 ## 25.1.35 (2024-03-15)
 
 ### Timeline

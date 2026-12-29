@@ -16,6 +16,16 @@
 
 The [React Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/react-rich-text-editor?utm_source=npm&utm_medium=listing&utm_campaign=react-rich-text-editor-npm) is a feature-rich WYSIWYG HTML editor and Markdown editor. The Rich Text Editor is widely used to create blogs, forum posts, notes sections, comment sections, messaging applications, and more. The control provides an efficient user interface for a better editing experience with mobile support. It has a variety of tools to edit and format rich content, and it return a valid HTML markup or Markdown (MD) content. It allows users to insert images, links, tables, media files and lists with modular architectures.
 
+> ### 🚀 Try the new Modern Rich Text Editor
+>
+> Looking for a faster, more collaborative way to create content?
+>
+> The **Modern Rich Text Editor** brings real-time collaboration, comments, track changes, version history, and AI-assisted editing into your app. It also handles images, video, and audio better, supports flexible extensions, and has a redesigned editing interface.
+>
+> 👉 **[Explore the Modern Rich Text Editor](https://www.npmjs.com/package/@syncfusion/ej2-react-richtexteditor-ui)**
+>
+> ✅ **For new applications, we recommend the Modern Rich Text Editor.** [Try the Live Demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing)
+
 <div align="center">
     <h4>
         <a href="https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor/getting-started">📖Getting started</a> &#x2022; 

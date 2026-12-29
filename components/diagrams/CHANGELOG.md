@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### Diagram
+
+#### New Features
+
+- `FB60290` - Provided support to restrict node overlapping while dragging or revert nodes to their original positions when dropped over another node using the `nodeOverlapMode` property.
+
 ## 36.1.30 (2026-12-23)
 
 ### Diagram

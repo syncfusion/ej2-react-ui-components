@@ -20,7 +20,7 @@ The Syncfusion [React Rich Text Editor](https://www.syncfusion.com/rich-text-edi
     <h4>
         <a href="https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor-ui/getting-started">📖Getting started</a> &#x2022;
         <a href="https://ej2.syncfusion.com/react/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing">🚀Online demos</a> &#x2022;
-        <a href="https://www.syncfusion.com/rich-text-editor-sdk/react-rich-text-editor-ui">🌐Learn more</a>
+        <a href="https://www.syncfusion.com/rich-text-editor-sdk/react-modern-rich-text-editor">🌐Learn more</a>
     </h4>
 </div>
 
@@ -29,7 +29,7 @@ The Syncfusion [React Rich Text Editor](https://www.syncfusion.com/rich-text-edi
 <p align="center">
 Trusted by the world's leading companies
   <a href="https://www.syncfusion.com">
-    <img src="https://ej2.syncfusion.com/home/images/trusted_companies.png" alt="Bootstrap logo">
+    <img src="https://ej2.syncfusion.com/home/images/trusted_companies.png" alt="Trusted by the world's leading companies">
   </a>
 </p>
 
@@ -76,7 +76,7 @@ Then add the following CSS reference to the `src/App.css` file:
 @import '../node_modules/@syncfusion/ej2-tailwind3-theme/styles/richtexteditor-ui/index.css';
 ```
 
-### Add the Modern Rich Text Editor component with the Slash Commands extension
+### Add the Modern Rich Text Editor component with required extensions
 
 Add the Modern Rich Text Editor component to the `src/App.tsx` file, register the extensions the editor uses through the `extensions` property, and add the control's HTML elements to the component:
 
@@ -114,7 +114,7 @@ export default App;
 
 <blockquote>
     <p>ℹ️ <b>Note:</b></p>
-    <span>The example above registers the <code>standardExtension</code> preset, which loads every built-in extension, including the Slash Commands extension. Register only the extensions you need to keep the bundle size small. For detailed information on extension loading, refer to the Syncfusion<sup>®</sup> Modern Rich Text Editor <a href="https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor-ui/getting-started">Documentation</a>.</span>
+    <span>The example above registers the <code>standardExtension</code> preset, which loads most built-in extensions, including the Slash Commands extension. Comments, Track Changes, Version History, and Collaboration are not part of this preset. Register their extensions separately. Register only the extensions you need to keep the bundle size small. For detailed information on extension loading, refer to the Syncfusion<sup>®</sup> Modern Rich Text Editor <a href="https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor-ui/getting-started">Documentation</a>.</span>
 </blockquote>
 
 ### Run the application
@@ -136,83 +136,83 @@ The Modern Rich Text Editor component is also offered in the following list of f
 
 ## 🏗️ Showcase samples
 
-* [React Modern Rich Text Editor Email Composer demo](https://ej2.syncfusion.com/demos/react/#/tailwind3/rich-text-editor-ui/email-composer)
-* [React Modern Rich Text Editor editing Forum Post demo](https://ej2.syncfusion.com/demos/react/#/tailwind3/rich-text-editor-ui/forum-post-editor)
-* [React Modern Rich Text Editor HTML Preview demo](https://ej2.syncfusion.com/demos/react/#/tailwind3/rich-text-editor-ui/html-preview)
+* [React Modern Rich Text Editor Email Composer demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/rich-text-editor-ui/email-composer)
+* [React Modern Rich Text Editor editing Forum Post demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/rich-text-editor-ui/forum-discussion)
+* [React Modern Rich Text Editor HTML Preview demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/rich-text-editor-ui/html-preview)
 
 ## ✨ Key features
 
-* **AI Assistant** - Chat with an AI writing assistant inside the editor, with Copy, Regenerate, Voice, conversation history, skills, and connectors support. It lets authors draft and rewrite content and insert the result directly into the document.
+* [AI Assistant](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/ai-assist) - Chat with an AI writing assistant inside the editor, with Copy, Regenerate, Voice, conversation history, skills, and connectors support. It lets authors draft and rewrite content and insert the result directly into the document [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/ai-assistant.html).
 
-* **Real-Time Collaboration** - Let several users edit the same document at once, with live state synchronization, presence indicators, and remote cursors. It supports shared authoring with changes visible to everyone.
+* [Real-Time Collaboration](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/collaboration/real-time-collaboration) - Let several users edit the same document at once, with live state synchronization, presence indicators, and remote cursors. It supports shared authoring with changes visible to everyone.
 
-* **Comments** - Add, reply to, resolve, and manage comment threads within the editor. It supports feedback and discussion inside the document.
+* [Comments](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/collaboration/comments) - Add, reply to, resolve, and manage comment threads within the editor. It supports feedback and discussion inside the document [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/comments.html).
 
-* **Version History** - Capture, browse, compare, and restore document snapshots and revisions. It makes it easy to recover earlier versions of content.
+* [Version History](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/collaboration/version-history) - Capture, browse, compare, and restore document snapshots and revisions. It makes it easy to recover earlier versions of content [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/version-history.html).
 
-* **Track Changes** - Record insertions, deletions, and formatting changes, review them in a Changes panel, and accept or discard them one by one or in bulk. It supports review workflows for shared documents.
+* [Track Changes](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/collaboration/track-changes) - Record insertions, deletions, and formatting changes, review them in a Changes panel, and accept or discard them one by one or in bulk. It supports review workflows for shared documents [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/track-changes.html).
 
-* **Import and Export** - Import Word, HTML, and Markdown content, and export to Word, HTML, Markdown, and PDF. It moves content in and out of the editor while keeping its structure.
+* [Import and Export](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/import-and-export) - Import Word, HTML, and Markdown content, and export to Word, HTML, Markdown, and PDF. It moves content in and out of the editor while keeping its structure [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/word-import-export.html).
 
-* **Markdown Extension** - Edit, parse, and render Markdown natively, with live Markdown shortcuts and two-way Markdown input and output. It suits authors who write in Markdown.
+* [Markdown Extension](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/editor-value#load-content-as-markdown) - Edit, parse, and render Markdown natively, with live Markdown shortcuts and two-way Markdown input and output. It suits authors who write in Markdown [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/markdown-import-export.html).
 
-* **Paste Cleanup** - Clean content pasted from Word, Excel, Outlook, OneNote, Google Docs, Google Sheets, Apple apps, web pages, IDEs, Markdown, and plain text, with keep-format, clean-format, and plain-text modes. It keeps pasted content consistent with the editor's styles.
+* [Paste Cleanup](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/paste-cleanup) - Clean content pasted from Word, Excel, Outlook, OneNote, Google Docs, Google Sheets, Apple apps, web pages, IDEs, Markdown, and plain text, with keep-format, clean-format, and plain-text modes. It keeps pasted content consistent with the editor's styles [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/paste-cleanup.html).
 
-* **Find and Replace** - Search the document and replace one match or all matches. It speeds up editing of long content.
+* [Find and Replace](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/tools/find-and-replace) - Search the document and replace one match or all matches. It speeds up editing of long content [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/find-replace.html).
 
-* **Mentions** - Type `@` to suggest users from a configurable data source and mention them in content. It tags people directly in the text.
+* [Mentions](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/smart-editing/mentions) - Type `@` to suggest users from a configurable data source and mention them in content. It tags people directly in the text [View demo](https://ej2.syncfusion.com/demos/#/tailwind3/rich-text-editor-ui/mention.html).
 
-* **Source Code View** - Toggle an editable source view in JSON, HTML, or Markdown with the toolbar or Ctrl+Shift+H. Content is parsed, sanitized, and validated when the view closes; invalid content keeps the view open with an error and leaves the document unchanged. It lets advanced users edit markup safely.
+* [Source Code View](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/tools/source-code-view) - Toggle an editable source view in JSON, HTML, or Markdown with the toolbar or Ctrl+Shift+H. Content is parsed, sanitized, and validated when the view closes; invalid content keeps the view open with an error and leaves the document unchanged. It lets advanced users edit markup safely [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Rich Text Formatting** - Apply common text styles such as bold, italic, underline, strikethrough, subscript, superscript, fonts, and colors. It enables rich content authoring with a familiar formatting toolbar.
+* [Rich Text Formatting](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/text-formatting/inline-formats) - Apply common text styles such as bold, italic, underline, strikethrough, subscript, superscript, fonts, and colors. It enables rich content authoring with a familiar formatting toolbar [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Block Formatting** - Format content using headings, paragraphs, block quotes, code blocks, callouts, horizontal rules, and collapsible sections. It helps structure long-form documents with semantic blocks. Code blocks include a header with a Copy button and a Language Selector.
+* [Block Formatting](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/block-formatting/text-formats) - Format content using headings, paragraphs, block quotes, code blocks, callouts, horizontal rules, and collapsible sections. It helps structure long-form documents with semantic blocks. Code blocks include a header with a Copy button and a Language Selector [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Table Editing** - Create and manage tables with row, column, header, cell formatting, alignment, and deletion options. It supports structured tabular content authoring. Enhancements include merging and splitting cells, table grippers, numbered rows, frozen headers, header row and column toggles, and progressive selection from a cell to the whole table with Ctrl+A.
+* [Table Editing](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/table) - Create and manage tables with row, column, header, cell formatting, alignment, and deletion options. It supports structured tabular content authoring. Enhancements include merging and splitting cells, table grippers, numbered rows, frozen headers, header row and column toggles, and progressive selection from a cell to the whole table with Ctrl+A [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Image Editing** - Insert, update, replace, and remove images with support for captions, alt text, alignment, wrapping, and dimensions. It provides rich media control inside the editor.
+* [Image Editing](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/media/images) - Insert, update, replace, and remove images with support for captions, alt text, alignment, wrapping, and dimensions. It provides rich media control inside the editor [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Link Management** - Insert, edit, open, copy, and remove links using contextual editing actions. It keeps link references accurate and easy to manage.
+* [Link Management](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/links) - Insert, edit, open, copy, and remove links using contextual editing actions. It keeps link references accurate and easy to manage [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Lists** - Create bulleted, numbered, and checklist lists with multiple styles and indentation support. They are useful for organizing steps, items, and tasks in content.
+* [Lists](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/lists) - Create bulleted, numbered, and checklist lists with multiple styles and indentation support. They are useful for organizing steps, items, and tasks in content [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Automatic Markdown Formatting** - Automatically apply rich text formatting when typing common Markdown syntax for headings, lists, emphasis, code, and other supported content. It bridges Markdown shortcuts with a WYSIWYG experience.
+* [Automatic Markdown Formatting](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/editor-value#load-content-as-markdown) - Automatically apply rich text formatting when typing common Markdown syntax for headings, lists, emphasis, code, and other supported content. It bridges Markdown shortcuts with a WYSIWYG experience.
 
-* **Text Alignment** - Align content to the left, center, right, or justify. It supports consistent visual presentation across documents.
+* [Text Alignment](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/block-formatting/text-formats#align-text) - Align content to the left, center, right, or justify. It supports consistent visual presentation across documents [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Flexible Toolbar** - Configure automatic, expanded, multi-row, or scrollable toolbar layouts to suit different screen sizes and editing needs. It keeps the editing experience responsive and uncluttered.
+* [Flexible Toolbar](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/toolbar/toolbar-types) - Configure automatic, expanded, multi-row, or scrollable toolbar layouts to suit different screen sizes and editing needs. It keeps the editing experience responsive and uncluttered [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/toolbar.html).
 
-* **Quick Toolbars** - Provide contextual actions for links, images, tables, and other selected content. It speeds up common operations without leaving the editing area.
+* [Quick Toolbars](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/quick-toolbar) - Provide contextual actions for links, images, tables, and other selected content. It speeds up common operations without leaving the editing area [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/inline-editing.html).
 
-* **Slash Commands** - Quickly find and execute editor actions by typing `/` within the editing area. It enables keyboard-first content insertion and formatting.
+* [Slash Commands](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/slash-command) - Quickly find and execute editor actions by typing `/` within the editing area. It enables keyboard-first content insertion and formatting [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/slash-commands.html).
 
-* **Emoji** - Insert emoji and special characters from the toolbar, the Emoji slash command, or colon suggestions, with search, categories, custom data, and recently used emoji. It adds expressive characters without leaving the editor.
+* [Emoji](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/smart-editing/emoji-picker) - Insert emoji and special characters from the toolbar, the Emoji slash command, or colon suggestions, with search, categories, custom data, and recently used emoji. It adds expressive characters without leaving the editor [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Format Painter** - Copy inline and block formatting from a selection and apply it to other content. It repeats a style without setting each option again.
+* [Format Painter](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/text-formatting/format-painter) - Copy inline and block formatting from a selection and apply it to other content. It repeats a style without setting each option again [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/format-painter.html).
 
-* **Video and Audio** - Insert, embed, and manage dedicated video and audio blocks. It brings media beyond images into the document.
+* [Video and Audio](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/media/video) - Insert, embed, and manage dedicated video and audio blocks. It brings media beyond images into the document [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Undo and Redo** - Manage editing history with configurable undo and redo behavior. It improves editing confidence by making changes easier to correct.
+* [Undo and Redo](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/editor-configuration/undo-redo) - Manage editing history with configurable undo and redo behavior. It improves editing confidence by making changes easier to correct [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/basic-editing.html).
 
-* **Keyboard Shortcuts** - Configure custom keyboard shortcuts to support efficient editing workflows. It helps power users move faster through content.
+* [Keyboard Shortcuts](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/keyboard-shortcuts) - Configure custom keyboard shortcuts to support efficient editing workflows. It helps power users move faster through content.
 
-* **Word and Character Counter** - Show word and character counts in real time as content changes. It helps with length limits.
+* [Word and Character Counter](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/tools/word-count) - Show word and character counts in real time as content changes. It helps with length limits [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Print** - Print the editor content, formatted for the active editor, through the browser's print workflow. It produces a printable copy of the document.
+* [Print](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/tools/print) - Print the editor content, formatted for the active editor, through the browser's print workflow. It produces a printable copy of the document [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Full Screen and Resize** - Expand the editor to a distraction-free full-screen mode or resize the editing area. It gives more room for long documents.
+* [Full Screen and Resize](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/editor-configuration/full-screen) - Expand the editor to a distraction-free full-screen mode or resize the editing area. It gives more room for long documents [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/resizable-editor.html).
 
-* **Line Height** - Configure and apply custom line spacing to text blocks. It matches the spacing that the target layout needs.
+* [Line Height](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/text-formatting/line-height) - Configure and apply custom line spacing to text blocks. It matches the spacing that the target layout needs [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Clear Format Settings** - Choose which inline formatting, block formatting, and protected marks Clear Format removes. It keeps formatting cleanup predictable.
+* [Clear Format Settings](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/text-formatting/clear-format) - Choose which inline formatting, block formatting, and protected marks Clear Format removes. It keeps formatting cleanup predictable [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Form Validation** - Validate editor content inside HTML forms. It stops forms from submitting rich text that fails validation.
+* [Form Validation](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/editor-value#submit-editor-content-with-an-html-form) - Validate editor content inside HTML forms. It stops forms from submitting rich text that fails validation [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/form-validation.html).
 
-* **Dialog Configuration** - Set `target`, `isModal`, and `zIndex` for the Image, Link, and Table dialogs. It places dialogs correctly in the host page layout.
+* [Dialog Configuration](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/dialogs) - Set `target`, `isModal`, and `zIndex` for the Image, Link, and Table dialogs. It places dialogs correctly in the host page layout [View demo](https://ej2.syncfusion.com/javascript/demos/#/tailwind3/rich-text-editor-ui/full-featured-editing.html).
 
-* **Placeholder and Read-only** - Display placeholder text for empty content and restrict editing when read-only mode is enabled. It supports templates, previews, and gated editing experiences.
+* [Placeholder and Read-only](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/editor-value#show-placeholder-text) - Display placeholder text for empty content and restrict editing when read-only mode is enabled. It supports templates, previews, and gated editing experiences.
 
-* **Extensions** - Features load through the `extensions` property, so the editor includes only what you list. It helps reduce bundle size and keeps the component more efficient.
+* [Extensions](https://help.syncfusion.com/rich-text-editor-sdk/typescript/rich-text-editor-ui/extensions) - Features load through the `extensions` property, so the editor includes only what you list. It helps reduce bundle size and keeps the component more efficient.
 
 * **ProseMirror-based engine** - Built on top of the Syncfusion Headless Editor, which uses ProseMirror for the underlying document model and editing engine. It provides a robust, extensible foundation for rich content.
 
@@ -231,13 +231,13 @@ Product support is available through the following mediums.
 
 * [Support ticket](https://support.syncfusion.com/support/tickets/create) - Guaranteed Response in 24 hours | Unlimited tickets | Holiday support
 * [Community forum](https://www.syncfusion.com/forums/rich-text-editor-sdk?utm_source=npm&utm_medium=listing&utm_campaign=react-rich-text-editor-ui-npm)
-* [GitHub issues](https://github.com/syncfusion/ej2-react-ui-controls/issues/new)
+* [GitHub issues](https://github.com/syncfusion/ej2-react-ui-components/issues/new)
 * [Request feature or report bug](https://www.syncfusion.com/feedback/react?utm_source=npm&utm_medium=listing&utm_campaign=react-rich-text-editor-ui-npm)
 * Live chat
 
 ## 🔄 Change log
  
-Check the changelog [here](https://github.com/syncfusion/ej2-angular-ui-components/blob/master/components/rich-text-editor-ui/CHANGELOG.md). Get minor improvements and bug fixes every week to stay up to date with frequent updates.
+Check the changelog [here](https://github.com/syncfusion/ej2-react-ui-components/blob/master/components/richtexteditorui/CHANGELOG.md). Get minor improvements and bug fixes every week to stay up to date with frequent updates.
 
 ## Other Popular React Components
 

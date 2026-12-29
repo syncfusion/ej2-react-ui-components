@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### Slider
+
+#### Bug Fixes
+
+- `#I897897` - Fixed an issue where overlay backgrounds appeared transparent in dark mode with the Bootstrap 5.3 theme.
+
+### Uploader
+
+#### Bug Fixes
+
+- `#I898413` - Resolved an issue where the default drop area was not displayed in the Angular Uploader.
+
 ## 36.1.30 (2026-12-23)
 
 ### Input

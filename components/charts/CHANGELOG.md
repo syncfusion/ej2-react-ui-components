@@ -2,7 +2,143 @@
 
 ## [Unreleased]
 
-## 36.1.30 (2026-12-23)
+## 36.1.32 (2026-12-29)
+
+### Accumulation Chart
+
+#### Bug Fixes
+
+- `#I1075048` - Tooltips now position and align properly within the container bounds when rendered in compact accumulation charts.
+
+### Chart
+
+#### Bug Fixes
+
+- `#I901180` - The axis now keeps the `desiredIntervals` count when `minimum` and `maximum` are updated dynamically.
+
+## 36.1.28 (2026-12-17)
+
+### Accumulation Chart
+
+#### Features
+
+- **Enhanced Smart Data Labels:** Improved the smart algorithm for outside data labels in Pie, Doughnut, and Funnel charts. Labels use the available space more efficiently, connector lines are routed more cleanly, and overlapping labels are prevented. Charts remain readable even when many slices sit close together.
+
+### Chart
+
+#### Features
+
+- **WebGL Rendering for Large Datasets:** Added a GPU-accelerated WebGL rendering engine that draws very large datasets in a fraction of a second. A line chart renders 1 million data points in 110 ms and 10 million points in 263 ms. Rendering scales efficiently: going from 100,000 to 10 million points, 100 times more data, takes only about 4.5 times longer. Supplying data as compact numeric arrays instead of JSON objects speeds up rendering by a further 33% on average.
+
+| Data points (line series) | WebGL render time |
+| ------------------------- | ----------------- |
+| 100K | 58 ms |
+| 1M | 110 ms |
+| 5M | 221 ms |
+| 10M | 263 ms |
+
+- **Faster SVG Rendering for Large Datasets:** SVG rendering of 1,000,000 data points is now dramatically faster across common series types. Several series that previously froze or failed to render now draw in about a second.
+
+| Series (1M points) | Rendering speed |
+| ------------------ | --------------- |
+| Line | Up to 55% faster |
+| Bubble | Up to 38% faster |
+| Scatter | Up to 30% faster |
+| Column | Now renders (previously unresponsive) |
+| Bar | Now renders (previously unresponsive) |
+| Stacking Column | Now renders (previously failed to render) |
+| Stacking Bar | Now renders (previously failed to render) |
+
+- **Axis Break:** Large gaps between values no longer force the chart to spend space on empty ranges. Breaking the axis across a gap makes better use of the plot area while keeping both small and large values readable.
+- **Empty Points for Missing X-Values:** Data points with missing X-values on category axes are now treated as empty points, giving cleaner charts for incomplete or sparse datasets.
+- `#I800049` - **Smart Data Labels for Cartesian Series:** Data labels in Cartesian series now reposition automatically to reduce overlap, so values stay readable in dense charts without manual label adjustments.
+- `#I871151` - **Decimal or Whole-Number Axis Labels:** Added support for the `allowDecimals` property in Chart axes. Set it to `false` to show whole numbers only on the axis labels, so the scale matches the kind of data being plotted.
+
+#### Breaking Changes
+
+- The built-in WebMCP support has been moved to `@syncfusion/ej2-webmcp`. The Chart no longer registers WebMCP tools directly. To continue using WebMCP integration, use `ChartWebMcp` from `@syncfusion/ej2-webmcp`, which provides the same tools with access control, field policy, and approval workflows:
+
+```
+import { WebMcp, ChartWebMcp } from '@syncfusion/ej2-webmcp';
+ 
+WebMcp.Inject(ChartWebMcp);
+WebMcp.register(chart, options);
+```
+
+- The following WebMCP-related APIs have been removed from the Chart:
+
+    - `enableWebMcp`
+    - `webMcpSettings` (ChartWebMcpSettings)
+    - `beforeWebMcpToolExecute`
+    - `getWebMcpTools()`
+    - `WebMcpChart` module
+    - All `WebMcp*` interfaces
+
+### Chart3D
+
+#### Features
+
+- `#I871151` - **Decimal or Whole-Number Axis Labels:** Added support for the `allowDecimals` property in Chart3D axes. Set it to `false` to show whole numbers only on the axis labels, so the scale matches the data.
+
+### Stock Chart
+
+#### Features
+
+- **Faster Rendering for Large Financial Datasets:** Large financial datasets now render far faster, and several series that used to hang the page now render within seconds.
+
+| Series (1M points) | Rendering speed |
+| ------------------ | --------------- |
+| Candle | Up to 93% faster |
+| Hilo Open Close | Now renders (previously unresponsive) |
+| Hilo | Now renders (previously unresponsive) |
+| Column | Now renders |
+
+- **Faster Data Aggregation:** Data grouping on large time-series datasets is now much faster, which makes interactions noticeably smoother.
+
+| Series with aggregation (100K points) | Rendering speed |
+| ------------------------------------- | --------------- |
+| Area | 99% faster |
+| Line | 98% faster |
+| Spline | 98% faster |
+| Candle | 97% faster |
+| Hilo | Now renders (previously unresponsive) |
+
+- `#I871151` - **Decimal or Whole-Number Axis Labels:** Added support for the `allowDecimals` property in Stock Chart axes. Set it to `false` to show whole numbers only on the axis labels, giving more control over how values appear on the axis.
+
+## 35.2.15 (2026-12-01)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I891299` - Rotated category axis labels are no longer clipped when the value axis is inverted. A tooltip now shows the full text of truncated category axis labels on hover.
+- `#I1064955` - Column and bar series on a DateTime axis are now sized from visible column and bar series only and capped by the axis interval, so columns no longer become too thin or span several labels.
+
+## 35.2.12 (2026-11-18)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I879710` - Fixed the issue where the date-time axis range padding and labels were incorrect when all the series were hidden.
+
+## 35.1.46 (2026-11-11)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I883721` - Fixed the issue where chart freezes due to an infinite loop in text wrap when axis title width is smaller than a single character.
+
+## 35.1.43 (2026-11-03)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I876923` - Fixed stack label vertical alignment issue on the last bar in a `StackingBar` chart when `plotOffsetTop` and `plotOffsetBottom` are applied.
+
+## 35.1.37 (2026-09-29)
 
 ### Chart
 
@@ -16,31 +152,141 @@
 
 - `#I843312` - The console error no longer occurs when moving the mouse over the 3D pie chart after resizing the panel.
 
-### Charts
+## 34.2.6 (2026-09-01)
 
-#### Feature
-
-- Users can now use the `noDataTemplate` property in Charts to define a custom template that clearly indicates when chart data is unavailable.
-        Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/tailwind3/chart/no-data-template)
+### Chart
 
 #### Bug Fixes
 
-- `#T745980` - The legend text trim tooltip will no longer be cropped at the bottom of the legend bounds.
-- `#T754125` - The marker will no longer render when it exceeds the axis range.
+-`I1048870` - The crosshair and tooltip now remain aligned to the same data point when `snapToData` is enabled, even in series with empty points or data gaps.
 
-### Accumulation Chart
+## 34.2.5 (2026-08-25)
 
-#### Feature
+### Chart
 
-- Users can now use the `noDataTemplate` property in Accumulation Chart to define a custom template that clearly indicates when chart data is unavailable.
+#### Bug Fixes
 
-### Stock Chart
+- `#I858273` - Data labels are now positioned correctly when `enableRotation` is enabled in inverted charts.
 
-#### Feature
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
 
-- Users can now use the `noDataTemplate` property in Stock Chart to define a custom template that clearly indicates when chart data is unavailable.
+#### New Features
+
+- `#I849015` - Introduced the new `Rotate45WithTrim` and `Rotate90WithTrim` `LabelIntersectAction` options, which apply the `Trim` logic to improve label visibility and then rotate the labels by 45° or 90° respectively.
+
+### 3DChart
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+### 3DCircularChart
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+### AccumulationChart
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+### BulletChart
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+### RangeNavigator
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+### Sankey
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+### StockChart
+
+#### Bug Fixes
+
+- `#FB74509` - Added caching for text measurement results in `measureText`, reducing repeated width and height calculations and improving overall rendering performance.
+
+## 34.2.4 (2026-08-18)
+
+### Chart
+
+#### Bug Fixes
+
+- Updated component name casing in telemetry to ensure consistent event tracking and reporting.
+
+## 34.2.3 (2026-08-11)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I851856` - The `edgeLabelPlacement: 'Shift'` is now working properly and trims the last label without overlapping.
+
+## 34.1.33 (2026-07-28)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I839115` - Axis label tooltip now correctly interprets `<br>` tags as line breaks, improving readability instead of displaying raw HTML text.
+- `#I839084` - The `legendClick` event in Accumulation Chart now triggers correctly when `legendSettings.toggleVisibility` is set to `false`, enabling custom legend interaction logic such as filtering and visibility updates.
+
+## 34.1.29 (2026-07-06)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I842396` - The data label is now rendered correctly above the trackball when hovering over a bubble point.
+
+### 3DCircularChart
+
+#### Bug Fixes
+
+- `#I843312` - The console error no longer occurs when moving the mouse over the 3D pie chart after resizing the panel.
+
+
+## 32.2.12 (2026-06-09)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I842396` - The data label is now rendered correctly above the trackball when hovering over a bubble point.
+
+### 3DCircularChart
+
+#### Bug Fixes
+
+- `#I843312` - The console error no longer occurs when moving the mouse over the 3D pie chart after resizing the panel.
 
 ## 33.2.10 (2026-06-02)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I1026972` - Axis label tooltip now correctly interprets `<br>` tags as line breaks, improving readability instead of displaying raw HTML text.
+- `#I1027864` - Stacked column series now toggles visibility correctly through legend interaction without causing incorrect series visibility.
+
+## 33.2.8 (2026-05-26)
+
+- `#I1026478` - The `legendClick` event in Accumulation Chart now triggers correctly when `legendSettings.toggleVisibility` is set to `false`, enabling custom legend interaction logic such as filtering and visibility updates.
+- `#FB73933` - Stacked labels now render correctly after legend toggling in grouped stacked series, without overlapping.
+- `#FB69182` - Column series now renders with the correct width when only a single data point is provided.
+- `#I835295` - Zoom out now works correctly after performing maximum zoom-in through all interaction modes.
+
+## 33.2.4 (2026-04-28)
 
 ### Chart
 
@@ -50,6 +296,14 @@
 - `#I827966` - Data label line breaks (`\n`) are now correctly applied when mapped from the data source
 
 ## 33.1.47 (2026-04-07)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I824582` - The Y‑axis range is now calculated properly when rendering multiple charts.
+
+## 33.1.44 (2026-03-16)
 
 ### Chart
 
@@ -99,7 +353,87 @@ Explore the demo [here](https://ej2.syncfusion.com/demos/#/material3/sankey/defa
 
 - **Export & Print** – Export charts as images (PNG, JPEG, SVG) or PDF, and print directly for reports and presentations.
 
-## 31.2.6 (2025-12-02)
+## 32.2.9 (2026-03-10)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I815160` - The scrollbar is now properly rendered when `isInversed` is enabled
+
+## 32.2.8 (2026-03-03)
+
+### Chart
+
+#### Bug Fixes
+
+- `I811385` - The chart data label now display correctly in the top and bottom positions when the angle is set to 90 degree.
+
+## 32.1.25 (2026-01-24)
+
+### Chart
+
+#### Bug Fixes
+
+- The `columnWidthInPixel` property works correctly when the `enableSideBySidePlacement` property is disabled.
+
+## 32.1.24 (2026-01-20)
+
+### Chart
+
+#### Bug Fixes
+
+- `I801695` - Multi-series chart data now exports properly to Excel.
+
+## 32.1.20 (2025-12-20)
+
+### Chart
+
+#### Bug Fixes
+
+- `I798374` - Fixed an issue where series animations did not animate from right to left when RTL mode was enabled.
+
+## 32.1.19 (2025-12-16)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I788505` - Hovering over the scatter chart in the spreadsheet now does not throw a console error.
+
+## 31.2.18 (2025-12-09)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I774573` - Now, the column chart is rendered properly with `columnWidthInPixel` when rendered with column.
+
+## 31.2.16 (2025-12-02)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I788505` - Hovering over the scatter chart in the spreadsheet now does not throw a console error.
+
+## 31.2.15 (2025-11-25)
+
+### Chart
+
+#### Bug Fixes
+
+- `#I784564` - The chart is now updated properly after removing the multilevel label.
+
+## 31.2.12 (2025-11-18)
+
+### Chart
+
+#### Bug Fixes
+
+- `#F71059` - Polar range column now display properly even when the low and high values are the same.
+
+## 31.2.10 (2025-11-11)
 
 ### Chart
 
@@ -139,6 +473,10 @@ Explore the demo [here](https://ej2.syncfusion.com/demos/#/material3/sankey/defa
 - `#I771969` - Now, no extra space will be created on multilevel labels when the text width is reduced.
 - `#I770538` - Axis label colors were updated for dark and high-contrast themes to improve visibility.
 - `#I774667` - The console error will no longer occur when hovering over the trendline legend text.
+
+#### Breaking Changes
+
+- The axis label color was updated to `#FFFFFFE6` for the dark theme and `#FFFFFF` for the high contrast theme.
 
 ## 31.2.2 (2025-10-15)
 
@@ -3839,4 +4177,29 @@ Graphics (SVG).
 - **Animation** - Chart series will be animated when rendering and refreshing the chart widget.
 - **User Interaction** - Supports interactive features that are zooming, panning, crosshair, trackball, tooltip, and data point selection.
 - **Annotation** - Supports annotation to mark a specific area in chart.
-- **Export** - Supports to print the chart directly from the browser and exports the chart in both JPEG and PNG format.
+- **Export** - Supports to print the chart directly from the browser and exports the chart in both JPEG and PNG format.## 36.1.30 (2026-12-23)
+
+### Charts
+
+#### Feature
+
+- Users can now use the `noDataTemplate` property in Charts to define a custom template that clearly indicates when chart data is unavailable.
+        Explore the demo [here](https://ej2.syncfusion.com/react/demos/#/tailwind3/chart/no-data-template)
+
+#### Bug Fixes
+
+- `#T745980` - The legend text trim tooltip will no longer be cropped at the bottom of the legend bounds.
+- `#T754125` - The marker will no longer render when it exceeds the axis range.
+
+### Accumulation Chart
+
+#### Feature
+
+- Users can now use the `noDataTemplate` property in Accumulation Chart to define a custom template that clearly indicates when chart data is unavailable.
+
+### Stock Chart
+
+#### Feature
+
+- Users can now use the `noDataTemplate` property in Stock Chart to define a custom template that clearly indicates when chart data is unavailable.
+

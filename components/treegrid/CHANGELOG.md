@@ -2,19 +2,37 @@
 
 ## [Unreleased]
 
-## 36.1.30 (2026-12-23)
+## 36.1.32 (2026-12-29)
 
 ### Tree Grid
 
-#### Features
+#### Bug Fixes
 
-- The virtual scrolling has been significantly enhanced for smoothness. This ensures fluid vertical and horizontal transitions, providing a much smoother and more responsive experience during fast scrolling when `virtualization` is enabled.
+- `#I901095` - Resolved TreeGrid accessibility issues related to checkbox label localization and keyboard focus handling.
+
+## 36.1.28 (2026-12-18)
+
+### Tree Grid
 
 #### Breaking changes
 
-- Hover effects on selected rows are now consistent across all themes. The hover and selected colours are aligned, making hovered selected rows easier to recognize and improving visual feedback, usability, and consistency.
+- The built-in WebMCP support has been moved to `@syncfusion/ej2-webmcp`. The TreeGrid no longer registers WebMCP tools directly. To continue using WebMCP integration, use `TreeGridWebMcp` from `@syncfusion/ej2-webmcp`, which provides the same tools with access control, field policy, and approval workflows:
 
-undefined- The virtual scrolling has been significantly enhanced for smoothness. This ensures fluid vertical and horizontal transitions, providing a much smoother and more responsive experience during fast scrolling when `virtualization` is enabled.
+```typescript
+import { WebMcp, TreeGridWebMcp } from '@syncfusion/ej2-webmcp';
+ 
+WebMcp.Inject(TreeGridWebMcp);
+WebMcp.register(treegrid, options);
+```
+
+- The following WebMCP-related APIs have been removed from the TreeGrid:
+
+    - `enableWebMcp`
+    - `webMcpSettings` (TreeGridWebMcpSettings)
+    - `beforeWebMcpToolExecute`
+    - `getWebMcpTools()`
+    - `WebMcpTreeGrid` module
+    - All `WebMcp*` interfaces
 
 ## 20.2.36 (2022-06-30)
 

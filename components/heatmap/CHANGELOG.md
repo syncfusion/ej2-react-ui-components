@@ -2,7 +2,18 @@
 
 ## [Unreleased]
 
-## 36.1.30 (2026-12-23)
+## 36.1.32 (2026-12-29)
+
+### HeatMap
+
+#### New Features
+
+- `#I674622` -  Added horizontal and vertical scrollbar support to the HeatMap component through the `scrollSettings` property, enabling cell navigation using scrollbars or the mouse wheel, scrollbar thumb resizing to display more or fewer cells, and scroll position change notifications through the `scrollStart`, `scrollChanged`, and `scrollEnd` events.
+
+- `#I450186` - HeatMap's axis labels can now include line break characters.
+- `#I287338` - Label templates can be displayed in place of cell labels to provide additional information.
+
+## 36.1.28 (2026-12-17)
 
 ### HeatMap
 

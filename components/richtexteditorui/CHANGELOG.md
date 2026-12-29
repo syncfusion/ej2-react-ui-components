@@ -41,6 +41,7 @@ A Schema based Rich Text Editor which handles the content making needs.## 36.1.2
 - **Extensions:** Load editor features through the `extensions` property to include only the required features and reduce bundle size. Supports creating and registering custom extensions to embed interactive, non-editable components as self-contained blocks within the document.
 - **Code Block Improvements:** Added support for code block headers with an integrated Copy button and a Language Selector dropdown.
 - **Dialog Settings Enhancements:** Added support for configuring `target`, `isModal`, and `zIndex` properties across dialog modules, including Image, Link, and Table dialogs.
+- **Selected Text:** Added the `getSelection` method, which returns the currently selected content as plain text.
 - **Form Validation Support:** Added integration with form validation workflows, enabling validation of editor content within HTML forms.
 
 #### Breaking API changes

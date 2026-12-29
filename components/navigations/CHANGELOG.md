@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### Sidebar
+
+#### Bug Fixes
+
+- `#I897897` - Fixed an issue where overlay backgrounds appeared transparent in dark mode with the Bootstrap 5.3 theme.
+
 ## 36.1.30 (2026-12-23)
 
 ### Toolbar

@@ -2,23 +2,29 @@
 
 ## [Unreleased]
 
-## 36.1.30 (2026-12-23)
+## 36.1.32 (2026-12-29)
 
 ### Spreadsheet
 
 #### Bug fixes
 
-- `#I896659` - Issue with "rich text edits not being persisted when typing after clicking formatted text inside the cell editor" has been resolved.
-- `#I896656` - Issue with "stale rich-text content being displayed after rich text is removed or replaced in a cell" has been resolved.
-- `#I889330` - Issue with "formula result cell formatting incorrectly changing to Percentage after loading a workbook through `openFromJson` with custom server-side processing" has been resolved.
-- `#I896178` - Issue with "where the `actionComplete` event was not triggered when note visibility was changed using Show/Hide Note or Show All Notes" has been resolved.
-- `#I895892` - Issue with "Replace All not finding matches for `upper-case` or `mixed-case` search text when Match Entire Cell Contents is enabled and Match Case is disabled in the Spreadsheet" has been resolved.
-- `#I895833` - Issue with "where notes with duplicate ids shared note boxes and connectors across multiple Spreadsheet instances on the same page" has been resolved.
-- `#I895806` - Issue with "where newly added or edited note content was lost when focus moved outside the spreadsheet" has been resolved.
-- `#I896586` - Issue with "stale overflow text being displayed while editing long unwrapped cell content with backspace" has been resolved.
-- `#I896656` - Issue with "gridlines remaining hidden after decreasing font size of overflowing text" has been resolved.
-- `#I896297` - Issue with "formula reference returning `#REF!` after sheet deletion" has been resolved.
-- `#I895494` - Issue with "cell values being lost or replaced with an empty value when typing quickly and pressing the enter key immediately" has been resolved.
+- `#I901481` - Issue with "`NPV` formula returning incorrect results when passing multiple cell ranges as the cash flow argument" has been resolved.
+
+- `#I901481` - Issue with "`NPV` formula returning incorrect results when passing multiple cell ranges as the cash flow argument" has been resolved.
+- `#I897487` - Issue with "double column header being displayed when creating a new workbook" has been resolved.
+- `#I897784` - Issue with "`firstElementChild` null reference error being thrown during repeated resize after horizontal scrolling" has been resolved.
+- `#I897425` - Issue with "rich text formatting being removed when editing cell content through the formula bar" has been resolved.
+- `#I897428` - Issue with "rich text editor keyboard shortcuts not toggling formatting off when applied again to selected text in edit mode" has been resolved.
+- `#I77126` - Issue with "cross-sheet formula returning `#REF!` when one sheet name is a case-insensitive substring of another" has been resolved.
+- `#I896897` - Issue with "the editor exiting edit mode when double-clicking rich text formatted content" has been resolved.
+- `#I892263` - Issue with "freeze panes viewport validation being skipped when rows or columns are previously frozen" has been resolved.
+- `#I890196` - Issue with "Spreadsheet focus is not restored after closing Ribbon drop-down using keyboard interaction" has been resolved.
+- `#I894378` - Issue with "source cell values not being cleared correctly during multi-cell cut-paste operations with cancelled cell updates" has been resolved.
+- `#I898478` - Issue with "clipboard accessibility warning triggered by focused aria-hidden element" has been resolved.
+- `#I891360` - Issue with "AutoFill generating incorrect relative formula references in filtered ranges for multi-row source formulas" has been resolved.
+- `#I896657` - Issue with "formula cell displaying formula text when committed from a styled editor containing previously pasted rich text" has been resolved.
+- `#I891429` - Issue with "filtered rows remaining hidden after deleting rows above and including the filter header row" has been resolved.
+- `#I898818` - Issue with "where undoing the deletion of a sorted column did not restore its sort state and sort indicator in spreadsheet" has been resolved.
 
 ## 35.1.46 (2026-11-11)
 
@@ -1458,7 +1464,25 @@ The Spreadsheet is an user interactive component to organize and analyze data in
 - **Save:** Provides option to save spreadsheet data as excel file.
 - **RTL:** Provides right-to-left mode which aligns content in the spreadsheet component from right to left.
 - **Localization:** Provides inherent support to localize the UI.
-- **Accessibility:** Provides with built-in accessibility support which helps to access all the spreadsheet component features using the keyboard, screen readers, or other assistive technology devices.## 36.1.28 (2026-12-17)
+- **Accessibility:** Provides with built-in accessibility support which helps to access all the spreadsheet component features using the keyboard, screen readers, or other assistive technology devices.## 36.1.30 (2026-12-23)
+
+### Spreadsheet
+
+#### Bug fixes
+
+- `#I896659` - Issue with "rich text edits not being persisted when typing after clicking formatted text inside the cell editor" has been resolved.
+- `#I896656` - Issue with "stale rich-text content being displayed after rich text is removed or replaced in a cell" has been resolved.
+- `#I889330` - Issue with "formula result cell formatting incorrectly changing to Percentage after loading a workbook through `openFromJson` with custom server-side processing" has been resolved.
+- `#I896178` - Issue with "where the `actionComplete` event was not triggered when note visibility was changed using Show/Hide Note or Show All Notes" has been resolved.
+- `#I895892` - Issue with "Replace All not finding matches for `upper-case` or `mixed-case` search text when Match Entire Cell Contents is enabled and Match Case is disabled in the Spreadsheet" has been resolved.
+- `#I895833` - Issue with "where notes with duplicate ids shared note boxes and connectors across multiple Spreadsheet instances on the same page" has been resolved.
+- `#I895806` - Issue with "where newly added or edited note content was lost when focus moved outside the spreadsheet" has been resolved.
+- `#I896586` - Issue with "stale overflow text being displayed while editing long unwrapped cell content with backspace" has been resolved.
+- `#I896656` - Issue with "gridlines remaining hidden after decreasing font size of overflowing text" has been resolved.
+- `#I896297` - Issue with "formula reference returning `#REF!` after sheet deletion" has been resolved.
+- `#I895494` - Issue with "cell values being lost or replaced with an empty value when typing quickly and pressing the enter key immediately" has been resolved.
+
+## 36.1.28 (2026-12-17)
 
 ### Spreadsheet
 

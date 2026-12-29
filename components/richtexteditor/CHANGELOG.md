@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### RichTextEditor
+
+#### Bug Fixes
+
+- `#I898009` - Now, the background color is correctly applied to elements with the `e-popup-overlay` class in the `Bootstrap 5.3` theme.
+
+- `#I900855` - Now, image resize handles are correctly positioned in the Rich Text Editor, regardless of the Chrome version.
+
 ## 34.1.29 (2026-07-06)
 
 ### RichTextEditor

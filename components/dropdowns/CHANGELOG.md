@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## 36.1.32 (2026-12-29)
+
+### MultiSelect
+
+#### Bug Fixes
+
+- `#I897667` - Fixed an issue in the `MultiSelect` component where clearing selected values also cleared the search text and reset the filtered list.
+
+### DropDownTree
+
+#### Bug Fixes
+
+- `#I898915` - Fixed an issue in the `DropDownTree` component where dynamically updating the fields property with a null value caused a console error.
+
 ## 36.1.30 (2026-12-23)
 
 ### ComboBox
